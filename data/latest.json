@@ -1,27 +1,28 @@
 {
-  "scan_date": "2026-12-12",
+  "scan_date": "2026-12-15",
   "tickers": [
     {
-      "ticker": "COCO.V",
+      "ticker": "NEXG.V",
       "grade": "B",
-      "composite_score": 48.0,
+      "composite_score": 50.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": true,
-      "issuer": "Coast Copper Corp.",
-      "insider_name": "Kosowan, Michael",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 250000.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 1.5387,
-      "price_range_20d": 40.32,
+      "issuer": "NexGold Mining Corp.",
+      "insider_name": "Baranowsky, Orin Michael",
+      "latest_role": "CEO",
+      "latest_value_cad": 52000.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 2.8667,
+      "price_range_20d": 134.69,
       "signal_reasons": [
-        "Insider buy $650,000 in 7d (10%Holder)",
-        "Cluster: 3+ transactions in 14d (multi-insider)",
+        "Insider buy $133,843 in 7d (CEO)",
+        "Cluster: 4+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Buy/mktcap ratio 2.3% (very strong signal)",
-        "Volume 1.5x 20d avg",
-        "Upward momentum +14.8% in 5 days"
+        "Volume 2.9x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -59,7 +60,7 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 117125.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 2.0867,
+      "volume_ratio_5d": 2.0894,
       "price_range_20d": 0.0,
       "signal_reasons": [
         "Insider buy $117,875 in 7d (10%Holder)",
@@ -71,9 +72,33 @@
       ]
     },
     {
+      "ticker": "MATA.V",
+      "grade": "B",
+      "composite_score": 45.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Matador Technologies Inc.",
+      "insider_name": "Sferra, Donato",
+      "latest_role": "CEO",
+      "latest_value_cad": 75000.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 3.5585,
+      "price_range_20d": 150.0,
+      "signal_reasons": [
+        "Insider buy $75,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 4.9% (very strong signal)",
+        "Volume 3.6x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
       "ticker": "OZ.V",
       "grade": "B",
-      "composite_score": 44.5,
+      "composite_score": 42.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
@@ -82,15 +107,61 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 300000.0,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 3.3292,
-      "price_range_20d": 45.95,
+      "volume_ratio_5d": 2.9948,
+      "price_range_20d": 50.0,
       "signal_reasons": [
         "Insider buy $376,185 in 7d (10%Holder)",
-        "Buy/mktcap ratio 1.6% (very strong signal)",
-        "Volume 3.3x 20d avg",
+        "Buy/mktcap ratio 1.3% (very strong signal)",
+        "Volume 3.0x 20d avg",
         "Volume spike >2x 20d avg",
         "Near 20d breakout level (>90% of range)",
-        "Upward momentum +12.1% in 5 days"
+        "Upward momentum +12.5% in 5 days"
+      ]
+    },
+    {
+      "ticker": "RKR.V",
+      "grade": "B",
+      "composite_score": 41.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Rokmaster Resources Corp.",
+      "insider_name": "Mirko, John Martin",
+      "latest_role": "CEO",
+      "latest_value_cad": 1320.0,
+      "latest_trade_date": "2026-12-01",
+      "volume_ratio_5d": 3.618,
+      "price_range_20d": 50.0,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Volume 3.6x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Near 20d breakout level (>90% of range)"
+      ]
+    },
+    {
+      "ticker": "GCR.CN",
+      "grade": "B",
+      "composite_score": 40.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "GoldCoast Resource Corp. - formerly Psyence Group Inc",
+      "insider_name": "Griffis, A. Thomas D.",
+      "latest_role": "CEO",
+      "latest_value_cad": 990.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.8726,
+      "price_range_20d": 265.52,
+      "signal_reasons": [
+        "Insider buy $19,120 in 7d (CEO)",
+        "Cluster: 5+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Volume 2.9x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -105,11 +176,11 @@
       "latest_role": "CEO",
       "latest_value_cad": 4000.0,
       "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 2.4443,
+      "volume_ratio_5d": 2.3762,
       "price_range_20d": 92.86,
       "signal_reasons": [
-        "Insider buy $23,490 in 7d (CEO)",
-        "Cluster: 5+ transactions in 14d (multi-insider)",
+        "Insider buy $16,000 in 7d (CEO)",
+        "Cluster: 3+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
         "Volume 2.4x 20d avg",
         "Volume spike >2x 20d avg",
@@ -129,13 +200,56 @@
       "latest_role": "CEO",
       "latest_value_cad": 30000.0,
       "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.0084,
+      "volume_ratio_5d": 0.9631,
       "price_range_20d": 37.29,
       "signal_reasons": [
         "Insider buy $6,579,999 in 7d (CEO)",
         "Cluster: 6+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Buy/mktcap ratio 21.5% (very strong signal)"
+        "Buy/mktcap ratio 15.4% (very strong signal)"
+      ]
+    },
+    {
+      "ticker": "LGN.V",
+      "grade": "B",
+      "composite_score": 40.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Logan Energy Corp.",
+      "insider_name": "Biersteker, Victoria",
+      "latest_role": "CEO",
+      "latest_value_cad": 41924.4,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.9017,
+      "price_range_20d": 4.58,
+      "signal_reasons": [
+        "Insider buy $7,427,603 in 7d (CEO)",
+        "Cluster: 13+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Price in tight base (4.6% range)"
+      ]
+    },
+    {
+      "ticker": "AUEN.V",
+      "grade": "C",
+      "composite_score": 38.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Golden Sky Minerals Corp. - formerly Luckystrike Resources Ltd.",
+      "insider_name": "Newell, John",
+      "latest_role": "CEO",
+      "latest_value_cad": 850.0000000000001,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 2.1815,
+      "price_range_20d": 30.77,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Volume 2.2x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Near 20d breakout level (>90% of range)"
       ]
     },
     {
@@ -162,6 +276,50 @@
       ]
     },
     {
+      "ticker": "HML.CN",
+      "grade": "C",
+      "composite_score": 36.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Heritage Mining Ltd.",
+      "insider_name": "Schloo, Peter",
+      "latest_role": "CEO",
+      "latest_value_cad": 9150.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.6236,
+      "price_range_20d": 66.67,
+      "signal_reasons": [
+        "Insider buy $152,060 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 2.1% (very strong signal)",
+        "Volume 1.6x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "COCO.V",
+      "grade": "C",
+      "composite_score": 36.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Coast Copper Corp.",
+      "insider_name": "Kosowan, Michael",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 250000.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.7455,
+      "price_range_20d": 52.08,
+      "signal_reasons": [
+        "Cluster: 0+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 3.0% (very strong signal)",
+        "Volume 1.7x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
       "ticker": "WRR.V",
       "grade": "C",
       "composite_score": 35.0,
@@ -173,7 +331,7 @@
       "latest_role": "Director",
       "latest_value_cad": 3150.0,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 3.1898,
+      "volume_ratio_5d": 3.1999,
       "price_range_20d": 66.67,
       "signal_reasons": [
         "Insider buy $6,320 in 7d (Director)",
@@ -182,137 +340,6 @@
         "Volume spike >2x 20d avg",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "OPTI.CN",
-      "grade": "C",
-      "composite_score": 35.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Optimi Health Corp.",
-      "insider_name": "Safarik, Bryan Edward",
-      "latest_role": "CEO",
-      "latest_value_cad": 4134.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.8189,
-      "price_range_20d": 58.7,
-      "signal_reasons": [
-        "Insider buy $55,331 in 7d (CEO)",
-        "Cluster: 16+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +22.0% in 5 days"
-      ]
-    },
-    {
-      "ticker": "CVB.V",
-      "grade": "C",
-      "composite_score": 35.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Compass Gold Corporation",
-      "insider_name": "Phillips, Larry",
-      "latest_role": "Director",
-      "latest_value_cad": 20074.95,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.2458,
-      "price_range_20d": 47.06,
-      "signal_reasons": [
-        "Insider buy $60,075 in 7d (Director)",
-        "Cluster: 3+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +13.3% in 5 days"
-      ]
-    },
-    {
-      "ticker": "TGOL.V",
-      "grade": "C",
-      "composite_score": 34.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Thunder Gold Corp.",
-      "insider_name": "Strashin, Elliot",
-      "latest_role": "CEO",
-      "latest_value_cad": 1200.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.5165,
-      "price_range_20d": 41.67,
-      "signal_reasons": [
-        "Insider buy $250,250 in 7d (CEO)",
-        "Cluster: 10+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Buy/mktcap ratio 2.6% (very strong signal)"
-      ]
-    },
-    {
-      "ticker": "LCU.CN",
-      "grade": "C",
-      "composite_score": 33.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Lion Copper Corp.",
-      "insider_name": "Alford, Tony Lee",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 18700.0,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 2.4843,
-      "price_range_20d": 45.16,
-      "signal_reasons": [
-        "Volume 2.5x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +6.4% in 5 days"
-      ]
-    },
-    {
-      "ticker": "RDU.V",
-      "grade": "C",
-      "composite_score": 33.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Radius Gold Inc.",
-      "insider_name": "Ridgway, Simon T.P.",
-      "latest_role": "Director",
-      "latest_value_cad": 4180.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 2.2803,
-      "price_range_20d": 60.42,
-      "signal_reasons": [
-        "Insider buy $4,180 in 7d (Director)",
-        "Volume 2.3x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +45.5% in 5 days"
-      ]
-    },
-    {
-      "ticker": "RKR.V",
-      "grade": "C",
-      "composite_score": 33.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Rokmaster Resources Corp.",
-      "insider_name": "Mirko, John Martin",
-      "latest_role": "CEO",
-      "latest_value_cad": 1320.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 3.4147,
-      "price_range_20d": 60.0,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Volume 3.4x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)"
       ]
     },
     {
@@ -326,16 +353,60 @@
       "insider_name": "Harte, Nathan",
       "latest_role": "CEO",
       "latest_value_cad": 2000.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 2.5068,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.5422,
       "price_range_20d": 100.0,
       "signal_reasons": [
-        "Insider buy $3,650 in 7d (CEO)",
-        "Cluster: 3+ transactions in 14d (multi-insider)",
+        "Insider buy $5,650 in 7d (CEO)",
+        "Cluster: 4+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
         "Volume 2.5x 20d avg",
         "Volume spike >2x 20d avg",
         "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "IQ.V",
+      "grade": "C",
+      "composite_score": 33.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "AirIQ Inc.",
+      "insider_name": "ROBB, MICHAEL",
+      "latest_role": "CEO",
+      "latest_value_cad": 4023.2149999999997,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.086,
+      "price_range_20d": 34.21,
+      "signal_reasons": [
+        "Insider buy $8,121 in 7d (CEO)",
+        "Cluster: 3+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Volume 2.1x 20d avg",
+        "Volume spike >2x 20d avg"
+      ]
+    },
+    {
+      "ticker": "GSR.V",
+      "grade": "C",
+      "composite_score": 31.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Gold Strike Resources Corp.",
+      "insider_name": "Everett, Calvin Clovis",
+      "latest_role": "Director",
+      "latest_value_cad": 70000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.3271,
+      "price_range_20d": 58.33,
+      "signal_reasons": [
+        "Insider buy $279,475 in 7d (Director)",
+        "Volume 1.3x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +24.1% in 5 days"
       ]
     },
     {
@@ -348,55 +419,34 @@
       "issuer": "Biomark Diagnostics Inc.",
       "insider_name": "Maula Bux, Rashid Ahmed",
       "latest_role": "Director",
-      "latest_value_cad": 1764.0,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 2.3118,
+      "latest_value_cad": 504.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.0571,
       "price_range_20d": 9.52,
       "signal_reasons": [
-        "Volume 2.3x 20d avg",
+        "Insider buy $3,504 in 7d (Director)",
+        "Volume 2.1x 20d avg",
         "Volume spike >2x 20d avg",
         "Price in tight base (9.5% range)",
         "Near 20d breakout level (>90% of range)"
       ]
     },
     {
-      "ticker": "FNI.CN",
-      "grade": "C",
-      "composite_score": 31.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Fathom Nickel Inc.",
-      "insider_name": "Fraser, Ian",
-      "latest_role": "CEO",
-      "latest_value_cad": 1000.0,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 2.2964,
-      "price_range_20d": 50.0,
-      "signal_reasons": [
-        "Insider buy $1,000 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Volume 2.3x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Near 20d breakout level (>90% of range)"
-      ]
-    },
-    {
-      "ticker": "ANK.V",
+      "ticker": "PGZ.V",
       "grade": "C",
       "composite_score": 30.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Angkor Resources Corp.",
-      "insider_name": "Weeks, Delayne",
+      "issuer": "Pan Global Resources Inc.",
+      "insider_name": "Mercier, Jason Alexander James",
       "latest_role": "CEO",
-      "latest_value_cad": 130.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 2.2243,
-      "price_range_20d": 44.23,
+      "latest_value_cad": 3500.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 2.2269,
+      "price_range_20d": 66.67,
       "signal_reasons": [
-        "Insider buy $258 in 7d (CEO)",
+        "Insider buy $3,500 in 7d (CEO)",
         "CEO/CFO buying",
         "Volume 2.2x 20d avg",
         "Volume spike >2x 20d avg",
@@ -416,8 +466,8 @@
       "latest_role": "CEO",
       "latest_value_cad": 5890.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 2.1775,
-      "price_range_20d": 21.62,
+      "volume_ratio_5d": 2.1609,
+      "price_range_20d": 22.22,
       "signal_reasons": [
         "Insider buy $15,200 in 7d (CEO)",
         "CEO/CFO buying",
@@ -428,26 +478,25 @@
       ]
     },
     {
-      "ticker": "GCR.CN",
+      "ticker": "AUME.V",
       "grade": "C",
       "composite_score": 30.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "GoldCoast Resource Corp. - formerly Psyence Group Inc",
-      "insider_name": "Nikiforuk, Michael A.J.",
+      "cluster_buying_flag": true,
+      "issuer": "Auriginal Mining Corp.",
+      "insider_name": "Cashin, Peter John",
       "latest_role": "CEO",
-      "latest_value_cad": 1995.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 2.7465,
-      "price_range_20d": 265.52,
+      "latest_value_cad": 2000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.9924,
+      "price_range_20d": 55.56,
       "signal_reasons": [
-        "Insider buy $18,130 in 7d (CEO)",
+        "Insider buy $4,000 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Volume 2.7x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Post-drop setup (>20% decline from 30d high)"
+        "Volume 2.0x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)"
       ]
     },
     {
@@ -462,101 +511,120 @@
       "latest_role": "Director",
       "latest_value_cad": 875.0000000000001,
       "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 1.6285,
+      "volume_ratio_5d": 1.6592,
       "price_range_20d": 25.0,
       "signal_reasons": [
         "Insider buy $17,880 in 7d (Director)",
         "Cluster: 3+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Volume 1.6x 20d avg",
+        "Volume 1.7x 20d avg",
         "Progressive volume accumulation (3+ days above avg)"
       ]
     },
     {
-      "ticker": "PGZ.V",
+      "ticker": "RI.CN",
       "grade": "C",
-      "composite_score": 30.5,
+      "composite_score": 29.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Pan Global Resources Inc.",
-      "insider_name": "Mercier, Jason Alexander James",
+      "issuer": "Royalties Inc. (formerly Xtierra Inc.)",
+      "insider_name": "Gallagher, Timothy David",
       "latest_role": "CEO",
-      "latest_value_cad": 3500.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 2.034,
-      "price_range_20d": 55.0,
+      "latest_value_cad": 31350.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.9064,
+      "price_range_20d": 16.67,
       "signal_reasons": [
-        "Insider buy $3,500 in 7d (CEO)",
+        "Insider buy $81,320 in 7d (CEO)",
         "CEO/CFO buying",
-        "Volume 2.0x 20d avg",
+        "Volume 2.9x 20d avg",
         "Volume spike >2x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "HML.CN",
+      "ticker": "OPTI.CN",
       "grade": "C",
-      "composite_score": 30.0,
+      "composite_score": 29.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Heritage Mining Ltd.",
-      "insider_name": "Schloo, Peter",
+      "cluster_buying_flag": true,
+      "issuer": "Optimi Health Corp.",
+      "insider_name": "Safarik, Jacob Frederick",
       "latest_role": "CEO",
-      "latest_value_cad": 17500.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 1.343,
-      "price_range_20d": 66.67,
+      "latest_value_cad": 930.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.8972,
+      "price_range_20d": 56.73,
       "signal_reasons": [
-        "Insider buy $98,300 in 7d (CEO)",
+        "Insider buy $41,527 in 7d (CEO)",
+        "Cluster: 11+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Buy/mktcap ratio 1.4% (very strong signal)",
-        "Volume 1.3x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)"
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +17.9% in 5 days"
       ]
     },
     {
-      "ticker": "RW.V",
+      "ticker": "BKM.V",
       "grade": "C",
-      "composite_score": 27.5,
+      "composite_score": 28.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "RenoWorks Software Inc.",
-      "insider_name": "Nerland, Nairn",
-      "latest_role": "CEO",
-      "latest_value_cad": 9600.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 1.1661,
-      "price_range_20d": 34.29,
-      "signal_reasons": [
-        "Insider buy $95,100 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Buy/mktcap ratio 1.3% (very strong signal)",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "EWG.CN",
-      "grade": "C",
-      "composite_score": 27.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Eat Well Investment Group Inc.",
-      "insider_name": "Brody, Daniel",
+      "issuer": "Pacific Booker Minerals Inc.",
+      "insider_name": "Park, John",
       "latest_role": "Director",
-      "latest_value_cad": 961329.96,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.7969,
+      "latest_value_cad": 38500.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 2.0775,
       "price_range_20d": 33.33,
       "signal_reasons": [
-        "Insider buy $1,441,995 in 7d (Director)",
-        "Buy/mktcap ratio 10.8% (very strong signal)",
-        "Volume 1.8x 20d avg"
+        "Insider buy $64,400 in 7d (Director)",
+        "Volume 2.1x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "DAN.V",
+      "grade": "C",
+      "composite_score": 28.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Arianne Phosphate Inc.",
+      "insider_name": "Ayotte, Genevieve",
+      "latest_role": "CEO",
+      "latest_value_cad": 7999.9400000000005,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.7657,
+      "price_range_20d": 52.63,
+      "signal_reasons": [
+        "Insider buy $108,000 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "PHOS.CN",
+      "grade": "C",
+      "composite_score": 28.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "First Phosphate Corp.",
+      "insider_name": "Kent, James Peter",
+      "latest_role": "Director",
+      "latest_value_cad": 5000.5,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.6542,
+      "price_range_20d": 44.0,
+      "signal_reasons": [
+        "Insider buy $218,994 in 7d (Director)",
+        "Cluster: 6+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying"
       ]
     },
     {
@@ -571,13 +639,33 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 516001.59,
       "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 2.7723,
+      "volume_ratio_5d": 2.7275,
       "price_range_20d": 0.0,
       "signal_reasons": [
         "Buy/mktcap ratio 5.1% (very strong signal)",
-        "Volume 2.8x 20d avg",
+        "Volume 2.7x 20d avg",
         "Volume spike >2x 20d avg",
         "Price in tight base (0.0% range)"
+      ]
+    },
+    {
+      "ticker": "EWG.CN",
+      "grade": "C",
+      "composite_score": 27.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Eat Well Investment Group Inc.",
+      "insider_name": "Brody, Daniel",
+      "latest_role": "Director",
+      "latest_value_cad": 961329.96,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 1.6413,
+      "price_range_20d": 33.33,
+      "signal_reasons": [
+        "Insider buy $1,441,995 in 7d (Director)",
+        "Buy/mktcap ratio 10.8% (very strong signal)",
+        "Volume 1.6x 20d avg"
       ]
     },
     {
@@ -592,99 +680,77 @@
       "latest_role": "CEO",
       "latest_value_cad": 170.0,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.8577,
-      "price_range_20d": 38.89,
+      "volume_ratio_5d": 1.1868,
+      "price_range_20d": 35.9,
       "signal_reasons": [
         "Insider buy $170 in 7d (CEO)",
         "CEO/CFO buying",
         "Progressive volume accumulation (3+ days above avg)",
         "Near 20d breakout level (>90% of range)",
-        "Upward momentum +28.6% in 5 days"
+        "Upward momentum +39.3% in 5 days"
       ]
     },
     {
-      "ticker": "FOR.V",
-      "grade": "C",
-      "composite_score": 26.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Fortune Bay Corp.",
-      "insider_name": "Dawe, Wade K.",
-      "latest_role": "CEO",
-      "latest_value_cad": 17000.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.103,
-      "price_range_20d": 43.64,
-      "signal_reasons": [
-        "Insider buy $17,000 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +12.2% in 5 days"
-      ]
-    },
-    {
-      "ticker": "IQ.V",
-      "grade": "C",
-      "composite_score": 26.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "AirIQ Inc.",
-      "insider_name": "ROBB, MICHAEL",
-      "latest_role": "CEO",
-      "latest_value_cad": 4023.2149999999997,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 2.1804,
-      "price_range_20d": 31.71,
-      "signal_reasons": [
-        "Insider buy $4,023 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Volume 2.2x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Upward momentum +5.1% in 5 days"
-      ]
-    },
-    {
-      "ticker": "PNG.V",
+      "ticker": "ZAU.V",
       "grade": "C",
       "composite_score": 26.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": true,
-      "issuer": "Kraken Robotics Inc.",
-      "insider_name": "MacKay, Duane Joseph Alexander",
-      "latest_role": "CEO",
-      "latest_value_cad": 91800.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.3707,
-      "price_range_20d": 40.26,
+      "issuer": "Zodiac Gold Inc. (formerly 1329306 B.C. Ltd.)",
+      "insider_name": "Richards, Brett Allan",
+      "latest_role": "Director",
+      "latest_value_cad": 50005.7853,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.4347,
+      "price_range_20d": 26.42,
       "signal_reasons": [
-        "Insider buy $96,651 in 7d (CEO)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "Insider buy $51,651 in 7d (Director)",
+        "Cluster: 3+ transactions in 14d (multi-insider)",
         "CEO/CFO buying"
       ]
     },
     {
-      "ticker": "NIO.V",
+      "ticker": "SOI.V",
+      "grade": "C",
+      "composite_score": 25.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Sirios Resources Inc.",
+      "insider_name": "Ayotte, Genevieve",
+      "latest_role": "CEO",
+      "latest_value_cad": 42.300000000000004,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.8787,
+      "price_range_20d": 49.1,
+      "signal_reasons": [
+        "Insider buy $10,192 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "RDU.V",
       "grade": "C",
       "composite_score": 25.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Nio Strategic Metals Inc.",
-      "insider_name": "Blanchette, Jean-Sebastien",
-      "latest_role": "CEO",
-      "latest_value_cad": 1800.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 3.0249,
-      "price_range_20d": 50.0,
+      "issuer": "Radius Gold Inc.",
+      "insider_name": "Ridgway, Simon T.P.",
+      "latest_role": "Director",
+      "latest_value_cad": 4180.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 2.2058,
+      "price_range_20d": 63.04,
       "signal_reasons": [
-        "CEO/CFO buying",
-        "Volume 3.0x 20d avg",
+        "Insider buy $4,180 in 7d (Director)",
+        "Volume 2.2x 20d avg",
         "Volume spike >2x 20d avg",
-        "Post-drop setup (>20% decline from 30d high)"
+        "Progressive volume accumulation (3+ days above avg)",
+        "Upward momentum +48.4% in 5 days"
       ]
     },
     {
@@ -699,53 +765,54 @@
       "latest_role": "CEO",
       "latest_value_cad": 250005.00000000003,
       "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 1.0743,
-      "price_range_20d": 22.22,
+      "volume_ratio_5d": 1.1101,
+      "price_range_20d": 25.0,
       "signal_reasons": [
         "Cluster: 0+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Progressive volume accumulation (3+ days above avg)"
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "MGRO.V",
-      "grade": "C",
-      "composite_score": 24.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "MustGrow Biologics Corp.",
-      "insider_name": "Helash, Kevin Ross",
-      "latest_role": "CEO",
-      "latest_value_cad": 69526.8,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.6202,
-      "price_range_20d": 43.04,
-      "signal_reasons": [
-        "Insider buy $69,527 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)"
-      ]
-    },
-    {
-      "ticker": "TLA.V",
+      "ticker": "TGOL.V",
       "grade": "C",
       "composite_score": 24.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": true,
-      "issuer": "Titan Logix Corp.",
-      "insider_name": "Martin, Michael, John",
+      "issuer": "Thunder Gold Corp.",
+      "insider_name": "Strashin, Elliot",
       "latest_role": "CEO",
-      "latest_value_cad": 1225.0,
+      "latest_value_cad": 1200.0,
       "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.5983,
-      "price_range_20d": 4.17,
+      "volume_ratio_5d": 0.4386,
+      "price_range_20d": 41.67,
       "signal_reasons": [
-        "Insider buy $1,470 in 7d (CEO)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "Insider buy $6,225 in 7d (CEO)",
+        "Cluster: 4+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
-        "Price in tight base (4.2% range)"
+        "Buy/mktcap ratio 2.5% (very strong signal)"
+      ]
+    },
+    {
+      "ticker": "PNG.V",
+      "grade": "C",
+      "composite_score": 24.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Kraken Robotics Inc.",
+      "insider_name": "MacKay, Duane Joseph Alexander",
+      "latest_role": "CEO",
+      "latest_value_cad": 91800.0,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.3896,
+      "price_range_20d": 40.66,
+      "signal_reasons": [
+        "Insider buy $96,651 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying"
       ]
     },
     {
@@ -760,76 +827,76 @@
       "latest_role": "CEO",
       "latest_value_cad": 196600.0,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.1833,
-      "price_range_20d": 62.5,
+      "volume_ratio_5d": 0.2664,
+      "price_range_20d": 58.54,
       "signal_reasons": [
         "Insider buy $196,600 in 7d (CEO)",
         "CEO/CFO buying",
-        "Buy/mktcap ratio 2.2% (very strong signal)",
+        "Buy/mktcap ratio 1.7% (very strong signal)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "NET-UN.V",
+      "ticker": "TLA.V",
       "grade": "C",
-      "composite_score": 23.0,
-      "accumulation_flag": true,
+      "composite_score": 24.0,
+      "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Canadian Net Real Estate Investment Trust",
-      "insider_name": "Trudeau, Michel Claude",
+      "cluster_buying_flag": true,
+      "issuer": "Titan Logix Corp.",
+      "insider_name": "Martin, Michael, John",
+      "latest_role": "CEO",
+      "latest_value_cad": 1225.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.3417,
+      "price_range_20d": 4.17,
+      "signal_reasons": [
+        "Insider buy $1,470 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Price in tight base (4.2% range)"
+      ]
+    },
+    {
+      "ticker": "CVB.V",
+      "grade": "C",
+      "composite_score": 24.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Compass Gold Corporation",
+      "insider_name": "Phillips, Larry",
       "latest_role": "Director",
-      "latest_value_cad": 121940.00000000001,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 1.579,
-      "price_range_20d": 6.43,
+      "latest_value_cad": 20074.95,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.2087,
+      "price_range_20d": 53.33,
       "signal_reasons": [
-        "Insider buy $183,540 in 7d (Director)",
-        "Volume 1.6x 20d avg",
-        "Price in tight base (6.4% range)"
+        "Insider buy $60,075 in 7d (Director)",
+        "Cluster: 3+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying"
       ]
     },
     {
-      "ticker": "RIWI.V",
+      "ticker": "GORD.CN",
       "grade": "C",
-      "composite_score": 23.0,
+      "composite_score": 23.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "RIWI Corp.",
-      "insider_name": "Campbell, Travis Tyler",
+      "issuer": "Gordon Mining Group Inc.",
+      "insider_name": "Connacher, Ryan",
       "latest_role": "CEO",
-      "latest_value_cad": 240.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 1.6743,
-      "price_range_20d": 146.67,
+      "latest_value_cad": 6800.000000000001,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 1.9164,
+      "price_range_20d": 26.47,
       "signal_reasons": [
-        "Insider buy $240 in 7d (CEO)",
-        "Cluster: 1+ transactions in 14d (multi-insider)",
+        "Insider buy $14,300 in 7d (CEO)",
         "CEO/CFO buying",
-        "Volume 1.7x 20d avg",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "FLM.CN",
-      "grade": "C",
-      "composite_score": 23.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "First Lithium Minerals Corp.",
-      "insider_name": "Saltsman, Robert",
-      "latest_role": "CEO",
-      "latest_value_cad": 450.0,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 2.0998,
-      "price_range_20d": 50.0,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Volume 2.1x 20d avg",
-        "Volume spike >2x 20d avg",
-        "Post-drop setup (>20% decline from 30d high)"
+        "Volume 1.9x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Upward momentum +6.2% in 5 days"
       ]
     },
     {
@@ -844,156 +911,141 @@
       "latest_role": "Director",
       "latest_value_cad": 50000.0,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 1.7608,
-      "price_range_20d": 40.82,
+      "volume_ratio_5d": 1.8466,
+      "price_range_20d": 36.96,
       "signal_reasons": [
         "Insider buy $250,000 in 7d (Director)",
         "Volume 1.8x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)"
-      ]
-    },
-    {
-      "ticker": "LTH.V",
-      "grade": "C",
-      "composite_score": 22.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Lithium Ionic Corp.",
-      "insider_name": "Pritchard, Ian",
-      "latest_role": "Director",
-      "latest_value_cad": 20480.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 2.4207,
-      "price_range_20d": 82.69,
-      "signal_reasons": [
-        "Volume 2.4x 20d avg",
-        "Volume spike >2x 20d avg",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "OAM.V",
+      "ticker": "CAN.V",
       "grade": "C",
-      "composite_score": 22.5,
+      "composite_score": 21.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "OverActive Media Corp.",
-      "insider_name": "Pollack, Sheldon",
+      "issuer": "CANADIAN GOLD RESOURCES LTD.",
+      "insider_name": "Goguen, Ronald  J.",
       "latest_role": "CEO",
-      "latest_value_cad": 26760.0,
-      "latest_trade_date": "2023-12-06",
-      "volume_ratio_5d": 2.5936,
-      "price_range_20d": 100.0,
+      "latest_value_cad": 800.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.9601,
+      "price_range_20d": 83.33,
       "signal_reasons": [
-        "Volume 2.6x 20d avg",
-        "Volume spike >2x 20d avg",
+        "Insider buy $3,450 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 1.4% (very strong signal)",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "LTC.V",
+      "ticker": "ANK.V",
       "grade": "C",
-      "composite_score": 22.0,
+      "composite_score": 20.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Lotus Creek Exploration Inc.",
-      "insider_name": "Hartree Partners, LP",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 450000.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.4543,
-      "price_range_20d": 19.33,
+      "issuer": "Angkor Resources Corp.",
+      "insider_name": "Weeks, Delayne",
+      "latest_role": "CEO",
+      "latest_value_cad": 125.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 1.9052,
+      "price_range_20d": 32.08,
       "signal_reasons": [
-        "Insider buy $450,000 in 7d (10%Holder)",
-        "Volume 1.5x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)"
+        "Insider buy $515 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Volume 1.9x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "AUEN.V",
+      "ticker": "HAY.V",
       "grade": "C",
-      "composite_score": 21.0,
+      "composite_score": 20.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Golden Sky Minerals Corp. - formerly Luckystrike Resources Ltd.",
-      "insider_name": "Newell, John",
+      "issuer": "Hayasa Metals Inc.",
+      "insider_name": "Moore, Dennis",
       "latest_role": "CEO",
-      "latest_value_cad": 850.0000000000001,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 1.6272,
-      "price_range_20d": 30.77,
+      "latest_value_cad": 1450.0,
+      "latest_trade_date": "2026-12-05",
+      "volume_ratio_5d": 1.5646,
+      "price_range_20d": 60.0,
       "signal_reasons": [
-        "Insider buy $850 in 7d (CEO)",
         "CEO/CFO buying",
         "Volume 1.6x 20d avg",
-        "Near 20d breakout level (>90% of range)"
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "VIO.V",
+      "grade": "C",
+      "composite_score": 20.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Vior Gold Corporation Inc.",
+      "insider_name": "Savard, Mathieu",
+      "latest_role": "CEO",
+      "latest_value_cad": 17000.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 1.9762,
+      "price_range_20d": 42.86,
+      "signal_reasons": [
+        "Insider buy $17,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Volume 2.0x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "ALM.V",
+      "grade": "C",
+      "composite_score": 20.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Alliance Mining Corp.",
+      "insider_name": "Anderson, Christopher Ross",
+      "latest_role": "CEO",
+      "latest_value_cad": 1350.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.6562,
+      "price_range_20d": 43.48,
+      "signal_reasons": [
+        "Insider buy $1,350 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Volume 1.7x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
       "ticker": "HBFG.CN",
       "grade": "C",
-      "composite_score": 21.0,
+      "composite_score": 20.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": true,
       "issuer": "Happy Belly Food Group Inc.",
       "insider_name": "Black, Sean",
       "latest_role": "CEO",
-      "latest_value_cad": 2680.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.9324,
+      "latest_value_cad": 2720.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.6422,
       "price_range_20d": 25.37,
       "signal_reasons": [
-        "Insider buy $15,800 in 7d (CEO)",
+        "Insider buy $15,860 in 7d (CEO)",
         "Cluster: 6+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Upward momentum +7.2% in 5 days"
-      ]
-    },
-    {
-      "ticker": "BLM.V",
-      "grade": "C",
-      "composite_score": 20.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "BluMetric Environmental Inc.",
-      "insider_name": "Hilton, John Daniel",
-      "latest_role": "CEO",
-      "latest_value_cad": 823.62,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 1.302,
-      "price_range_20d": 31.43,
-      "signal_reasons": [
-        "Cluster: 0+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Volume 1.3x 20d avg"
-      ]
-    },
-    {
-      "ticker": "PAIN.V",
-      "grade": "C",
-      "composite_score": 20.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Vector Science and Therapeutics Corp. (formerly OpenSesame Acquisition Corp.)",
-      "insider_name": "Starr, James Russell",
-      "latest_role": "CEO",
-      "latest_value_cad": 12925.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.6236,
-      "price_range_20d": 43.46,
-      "signal_reasons": [
-        "Insider buy $61,525 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Buy/mktcap ratio 1.4% (very strong signal)"
+        "CEO/CFO buying"
       ]
     },
     {
@@ -1008,32 +1060,72 @@
       "latest_role": "Director",
       "latest_value_cad": 145880.0,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.8628,
-      "price_range_20d": 22.4,
+      "volume_ratio_5d": 0.8815,
+      "price_range_20d": 23.2,
       "signal_reasons": [
         "Insider buy $145,880 in 7d (Director)",
         "Cluster: 1+ transactions in 14d (multi-insider)"
       ]
     },
     {
-      "ticker": "TTS.V",
+      "ticker": "RW.V",
+      "grade": "C",
+      "composite_score": 20.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "RenoWorks Software Inc.",
+      "insider_name": "Nerland, Nairn",
+      "latest_role": "CEO",
+      "latest_value_cad": 9600.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.952,
+      "price_range_20d": 37.5,
+      "signal_reasons": [
+        "Insider buy $95,100 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 1.3% (very strong signal)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "SMY.V",
+      "grade": "C",
+      "composite_score": 20.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": true,
+      "issuer": "Search Minerals Inc.",
+      "insider_name": "Beigle, Jonathan",
+      "latest_role": "CEO",
+      "latest_value_cad": 100.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.2807,
+      "price_range_20d": 64.44,
+      "signal_reasons": [
+        "Insider buy $8,220 in 7d (CEO)",
+        "Cluster: 3+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "MGRO.V",
       "grade": "C",
       "composite_score": 19.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Tintina Mines Limited",
-      "insider_name": "Dufresne, Claude",
+      "issuer": "MustGrow Biologics Corp.",
+      "insider_name": "Helash, Kevin Ross",
       "latest_role": "CEO",
-      "latest_value_cad": 16000.0,
+      "latest_value_cad": 69526.8,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.7977,
-      "price_range_20d": 46.24,
+      "volume_ratio_5d": 0.582,
+      "price_range_20d": 42.5,
       "signal_reasons": [
-        "Insider buy $16,000 in 7d (CEO)",
         "CEO/CFO buying",
         "Near 20d breakout level (>90% of range)",
-        "Upward momentum +6.8% in 5 days"
+        "Upward momentum +8.1% in 5 days"
       ]
     },
     {
@@ -1048,153 +1140,74 @@
       "latest_role": "CEO",
       "latest_value_cad": 7500.0,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.3779,
+      "volume_ratio_5d": 0.4149,
       "price_range_20d": 50.0,
       "signal_reasons": [
         "CEO/CFO buying",
         "Near 20d breakout level (>90% of range)",
-        "Upward momentum +60.0% in 5 days"
+        "Upward momentum +33.3% in 5 days"
       ]
     },
     {
-      "ticker": "SKP.V",
+      "ticker": "TTS.V",
       "grade": "C",
       "composite_score": 19.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "StrikePoint Gold Inc.",
-      "insider_name": "Allen, Michael",
+      "issuer": "Tintina Mines Limited",
+      "insider_name": "Dufresne, Claude",
       "latest_role": "CEO",
-      "latest_value_cad": 15000.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.4359,
-      "price_range_20d": 25.32,
-      "signal_reasons": [
-        "Insider buy $43,888 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +12.1% in 5 days"
-      ]
-    },
-    {
-      "ticker": "METL.CN",
-      "grade": "C",
-      "composite_score": 19.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Metalite Resources Inc.",
-      "insider_name": "Storcheus, Oleksandr",
-      "latest_role": "CEO",
-      "latest_value_cad": 1650.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.0108,
-      "price_range_20d": 40.0,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +25.0% in 5 days"
-      ]
-    },
-    {
-      "ticker": "BBB.V",
-      "grade": "C",
-      "composite_score": 18.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Brixton Metals Corporation",
-      "insider_name": "Chen, Luogang",
-      "latest_role": "Director",
-      "latest_value_cad": 1950.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.8075,
-      "price_range_20d": 51.35,
-      "signal_reasons": [
-        "Insider buy $1,950 in 7d (Director)",
-        "Cluster: 1+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "INVR.CN",
-      "grade": "C",
-      "composite_score": 18.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Inverite Insights Inc.",
-      "insider_name": "Marrandino, Michele",
-      "latest_role": "CEO",
-      "latest_value_cad": 700.0000000000001,
+      "latest_value_cad": 16000.0,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.1789,
-      "price_range_20d": 41.38,
+      "volume_ratio_5d": 0.7233,
+      "price_range_20d": 47.06,
       "signal_reasons": [
-        "Insider buy $8,700 in 7d (CEO)",
-        "Cluster: 4+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying"
+        "CEO/CFO buying",
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +5.6% in 5 days"
       ]
     },
     {
-      "ticker": "SMY.V",
+      "ticker": "FOR.V",
       "grade": "C",
-      "composite_score": 18.0,
+      "composite_score": 18.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Search Minerals Inc.",
-      "insider_name": "Beigle, Jonathan",
+      "cluster_buying_flag": false,
+      "issuer": "Fortune Bay Corp.",
+      "insider_name": "Dawe, Wade K.",
       "latest_role": "CEO",
-      "latest_value_cad": 2600.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.2331,
-      "price_range_20d": 72.5,
+      "latest_value_cad": 17000.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 1.0423,
+      "price_range_20d": 48.0,
       "signal_reasons": [
-        "Insider buy $8,120 in 7d (CEO)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying"
+        "Insider buy $17,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Upward momentum +6.4% in 5 days"
       ]
     },
     {
-      "ticker": "WGT.V",
+      "ticker": "PWR.CN",
       "grade": "C",
       "composite_score": 18.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Westgate Energy Inc.",
-      "insider_name": "Kevol, Jordan Scott",
+      "issuer": "Captiva Verde Wellness Corp.",
+      "insider_name": "Ciachurski, Jeffrey Joseph",
       "latest_role": "CEO",
-      "latest_value_cad": 6750.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.8566,
-      "price_range_20d": 41.38,
-      "signal_reasons": [
-        "Cluster: 0+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "CAMB.V",
-      "grade": "C",
-      "composite_score": 18.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Cambria Gold Mines Inc.",
-      "insider_name": "McLeod, Robert John",
-      "latest_role": "CEO",
-      "latest_value_cad": 21000.0,
+      "latest_value_cad": 120.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.5093,
-      "price_range_20d": 47.73,
+      "volume_ratio_5d": 1.4099,
+      "price_range_20d": 33.33,
       "signal_reasons": [
-        "Insider buy $40,355 in 7d (CEO)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "Insider buy $640 in 7d (CEO)",
         "CEO/CFO buying",
+        "Volume 1.4x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -1210,31 +1223,33 @@
       "latest_role": "CEO",
       "latest_value_cad": 3000.0,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.7455,
-      "price_range_20d": 58.33,
+      "volume_ratio_5d": 0.9533,
+      "price_range_20d": 70.0,
       "signal_reasons": [
-        "Insider buy $12,405 in 7d (CEO)",
-        "Cluster: 5+ transactions in 14d (multi-insider)",
+        "Insider buy $11,055 in 7d (CEO)",
+        "Cluster: 4+ transactions in 14d (multi-insider)",
         "CEO/CFO buying"
       ]
     },
     {
-      "ticker": "CISC.CN",
+      "ticker": "CAMB.V",
       "grade": "C",
       "composite_score": 18.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Ciscom Corp.",
-      "insider_name": "Pepin, Michel",
+      "cluster_buying_flag": true,
+      "issuer": "Cambria Gold Mines Inc.",
+      "insider_name": "McLeod, Robert John",
       "latest_role": "CEO",
-      "latest_value_cad": 1360.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.1816,
-      "price_range_20d": 53.85,
+      "latest_value_cad": 21000.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.5346,
+      "price_range_20d": 50.0,
       "signal_reasons": [
-        "Cluster: 0+ transactions in 14d (multi-insider)",
-        "CEO/CFO buying"
+        "Insider buy $40,355 in 7d (CEO)",
+        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -1249,13 +1264,51 @@
       "latest_role": "Director",
       "latest_value_cad": 1724.9999999999998,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.1371,
-      "price_range_20d": 38.24,
+      "volume_ratio_5d": 0.1559,
+      "price_range_20d": 34.29,
       "signal_reasons": [
-        "Insider buy $1,725 in 7d (Director)",
-        "Cluster: 1+ transactions in 14d (multi-insider)",
+        "Cluster: 0+ transactions in 14d (multi-insider)",
         "CEO/CFO buying",
         "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "RIWI.V",
+      "grade": "C",
+      "composite_score": 18.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "RIWI Corp.",
+      "insider_name": "Campbell, Travis Tyler",
+      "latest_role": "CEO",
+      "latest_value_cad": 240.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.1009,
+      "price_range_20d": 137.5,
+      "signal_reasons": [
+        "Cluster: 0+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "INVR.CN",
+      "grade": "C",
+      "composite_score": 18.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Inverite Insights Inc.",
+      "insider_name": "Marrandino, Michele",
+      "latest_role": "CEO",
+      "latest_value_cad": 700.0000000000001,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.2378,
+      "price_range_20d": 41.38,
+      "signal_reasons": [
+        "Cluster: 0+ transactions in 14d (multi-insider)",
+        "CEO/CFO buying"
       ]
     },
     {
@@ -1270,8 +1323,8 @@
       "latest_role": "Director",
       "latest_value_cad": 9900.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.5845,
-      "price_range_20d": 48.94,
+      "volume_ratio_5d": 0.8146,
+      "price_range_20d": 52.87,
       "signal_reasons": [
         "Insider buy $10,600 in 7d (Director)",
         "Cluster: 2+ transactions in 14d (multi-insider)",
@@ -1280,150 +1333,48 @@
       ]
     },
     {
+      "ticker": "NET-UN.V",
+      "grade": "C",
+      "composite_score": 18.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Canadian Net Real Estate Investment Trust",
+      "insider_name": "Trudeau, Michel Claude",
+      "latest_role": "Director",
+      "latest_value_cad": 121940.00000000001,
+      "latest_trade_date": "2026-12-07",
+      "volume_ratio_5d": 0.7364,
+      "price_range_20d": 6.39,
+      "signal_reasons": [
+        "Insider buy $121,940 in 7d (Director)",
+        "Price in tight base (6.4% range)"
+      ]
+    },
+    {
       "ticker": "LFLR.CN",
       "grade": "C",
       "composite_score": 18.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
+      "cluster_buying_flag": false,
       "issuer": "LaFleur Minerals Inc. formerly, Quebec Pegmatite Holdings Corp.",
       "insider_name": "Elinesky, Andrew",
       "latest_role": "CEO",
       "latest_value_cad": 2025.0000000000002,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.5175,
+      "volume_ratio_5d": 0.5789,
       "price_range_20d": 42.31,
       "signal_reasons": [
-        "Insider buy $8,775 in 7d (CEO)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
+        "Insider buy $2,025 in 7d (CEO)",
+        "Cluster: 1+ transactions in 14d (multi-insider)",
         "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "METG.CN",
-      "grade": "C",
-      "composite_score": 17.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Metaguest.ai Incorporated",
-      "insider_name": "Keddy, Colin Malcom Lloyd",
-      "latest_role": "Director",
-      "latest_value_cad": 200.0,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 3.2427,
-      "price_range_20d": 128.57,
-      "signal_reasons": [
-        "Insider buy $200 in 7d (Director)",
-        "Volume 3.2x 20d avg",
-        "Volume spike >2x 20d avg"
-      ]
-    },
-    {
-      "ticker": "CNRI.V",
-      "grade": "C",
-      "composite_score": 17.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Canadian North Resources Inc.",
-      "insider_name": "Shim, Lee Q.",
-      "latest_role": "Director",
-      "latest_value_cad": 15600.0,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 3.4643,
-      "price_range_20d": 62.5,
-      "signal_reasons": [
-        "Insider buy $15,700 in 7d (Director)",
-        "Volume 3.5x 20d avg",
-        "Volume spike >2x 20d avg"
-      ]
-    },
-    {
-      "ticker": "FCA-U.V",
-      "grade": "C",
-      "composite_score": 16.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Firm Capital Apartment Real Estate Investment Trust",
-      "insider_name": "Reid, Scott",
-      "latest_role": "Other",
-      "latest_value_cad": 360.25,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 1.3854,
-      "price_range_20d": 14.25,
-      "signal_reasons": [
-        "Insider buy $12,100 in 7d (Other)",
-        "Cluster: 6+ transactions in 14d (multi-insider)",
-        "Volume 1.4x 20d avg",
-        "Price in tight base (14.2% range)"
-      ]
-    },
-    {
-      "ticker": "DHB.V",
-      "grade": "C",
-      "composite_score": 16.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Delivra Health Brands Inc.",
-      "insider_name": "Barrett, John",
-      "latest_role": "Director",
-      "latest_value_cad": 162.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 1.2441,
-      "price_range_20d": 28.57,
-      "signal_reasons": [
-        "Insider buy $834 in 7d (Director)",
-        "Cluster: 2+ transactions in 14d (multi-insider)",
-        "Buy/mktcap ratio 13.3% (very strong signal)",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "AIML.CN",
-      "grade": "C",
-      "composite_score": 16.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "AI/ML Innovations Inc.",
-      "insider_name": "Inwentash, Sheldon",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 100000.0,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 0.8193,
-      "price_range_20d": 33.33,
-      "signal_reasons": [
-        "Cluster: 0+ transactions in 14d (multi-insider)",
-        "Buy/mktcap ratio 1.5% (very strong signal)"
-      ]
-    },
-    {
-      "ticker": "HEAL.CN",
-      "grade": "C",
-      "composite_score": 16.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "RESTART LIFE SCIENCES CORP.",
-      "insider_name": "Loutskou, Steve",
-      "latest_role": "CEO",
-      "latest_value_cad": 100.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.0218,
-      "price_range_20d": 35.71,
-      "signal_reasons": [
-        "Insider buy $100 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Near 20d breakout level (>90% of range)"
       ]
     },
     {
       "ticker": "SAGE.V",
       "grade": "C",
-      "composite_score": 15.5,
+      "composite_score": 18.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
@@ -1432,13 +1383,318 @@
       "latest_role": "CEO",
       "latest_value_cad": 3000.0,
       "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.1015,
-      "price_range_20d": 77.78,
+      "volume_ratio_5d": 1.3271,
+      "price_range_20d": 70.0,
       "signal_reasons": [
         "Insider buy $3,000 in 7d (CEO)",
         "CEO/CFO buying",
+        "Volume 1.3x 20d avg",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "WGT.V",
+      "grade": "C",
+      "composite_score": 18.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Westgate Energy Inc.",
+      "insider_name": "Brown, Daniel Curt",
+      "latest_role": "CEO",
+      "latest_value_cad": 21000.000000000004,
+      "latest_trade_date": "2026-12-02",
+      "volume_ratio_5d": 1.3882,
+      "price_range_20d": 38.71,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Volume 1.4x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "LTC.V",
+      "grade": "C",
+      "composite_score": 17.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Lotus Creek Exploration Inc.",
+      "insider_name": "Hartree Partners, LP",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 450000.0,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 1.212,
+      "price_range_20d": 19.51,
+      "signal_reasons": [
+        "Insider buy $450,000 in 7d (10%Holder)",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "CCMI.V",
+      "grade": "C",
+      "composite_score": 17.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Canadian Critical Minerals Inc.",
+      "insider_name": "Morgan, John Robert",
+      "latest_role": "Director",
+      "latest_value_cad": 100000.01,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.1599,
+      "price_range_20d": 40.0,
+      "signal_reasons": [
+        "Buy/mktcap ratio 1.2% (very strong signal)",
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +25.0% in 5 days"
+      ]
+    },
+    {
+      "ticker": "FCA-U.V",
+      "grade": "C",
+      "composite_score": 17.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Firm Capital Apartment Real Estate Investment Trust",
+      "insider_name": "Reid, Scott",
+      "latest_role": "Other",
+      "latest_value_cad": 360.25,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.6465,
+      "price_range_20d": 15.0,
+      "signal_reasons": [
+        "Cluster: 0+ transactions in 14d (multi-insider)",
+        "Volume 1.6x 20d avg"
+      ]
+    },
+    {
+      "ticker": "HIDE.V",
+      "grade": "C",
+      "composite_score": 16.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Hydaway Digital Corp.",
+      "insider_name": "Kottmeier, Karl Eric",
+      "latest_role": "CEO",
+      "latest_value_cad": 18200.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 1.3843,
+      "price_range_20d": 61.54,
+      "signal_reasons": [
+        "Insider buy $18,200 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Buy/mktcap ratio 1.6% (very strong signal)",
+        "Volume 1.4x 20d avg",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "FNI.CN",
+      "grade": "C",
+      "composite_score": 16.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Fathom Nickel Inc.",
+      "insider_name": "Fraser, Ian",
+      "latest_role": "CEO",
+      "latest_value_cad": 1000.0,
+      "latest_trade_date": "2026-12-07",
+      "volume_ratio_5d": 0.0308,
+      "price_range_20d": 50.0,
+      "signal_reasons": [
+        "Insider buy $1,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Near 20d breakout level (>90% of range)"
+      ]
+    },
+    {
+      "ticker": "WSR.CN",
+      "grade": "C",
+      "composite_score": 15.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Western Star Resources Inc.",
+      "insider_name": "Morgan, Blake",
+      "latest_role": "CEO",
+      "latest_value_cad": 1150.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.2507,
+      "price_range_20d": 47.17,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Upward momentum +15.2% in 5 days",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "PUMA.V",
+      "grade": "C",
+      "composite_score": 15.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Puma Exploration Inc.",
+      "insider_name": "Robillard, Marcel",
+      "latest_role": "CEO",
+      "latest_value_cad": 400.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.9232,
+      "price_range_20d": 37.5,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "BOL.V",
+      "grade": "C",
+      "composite_score": 15.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Bold Ventures Inc.",
+      "insider_name": "MacLachlan, Bruce A.",
+      "latest_role": "CEO",
+      "latest_value_cad": 4200.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.9695,
+      "price_range_20d": 20.0,
+      "signal_reasons": [
+        "Insider buy $4,320 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "OAM.V",
+      "grade": "C",
+      "composite_score": 15.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "OverActive Media Corp.",
+      "insider_name": "Pollack, Sheldon",
+      "latest_role": "CEO",
+      "latest_value_cad": 26760.0,
+      "latest_trade_date": "2023-12-06",
+      "volume_ratio_5d": 2.0488,
+      "price_range_20d": 75.0,
+      "signal_reasons": [
+        "Volume 2.0x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Upward momentum +33.3% in 5 days",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "SRC.V",
+      "grade": "C",
+      "composite_score": 15.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Stakeholder Gold Corp.",
+      "insider_name": "Berlet, Christopher James",
+      "latest_role": "CEO",
+      "latest_value_cad": 19150.0,
+      "latest_trade_date": "2026-12-07",
+      "volume_ratio_5d": 0.4982,
+      "price_range_20d": 10.32,
+      "signal_reasons": [
+        "Insider buy $19,150 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Price in tight base (10.3% range)",
+        "Upward momentum +6.9% in 5 days"
+      ]
+    },
+    {
+      "ticker": "ACDX.CN",
+      "grade": "C",
+      "composite_score": 15.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "American Copper Development Corporation",
+      "insider_name": "Bowering, Andrew William",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 15800.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 2.1463,
+      "price_range_20d": 121.74,
+      "signal_reasons": [
+        "Volume 2.1x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "GKO.V",
+      "grade": "C",
+      "composite_score": 15.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Geekco Technologies Corporation",
+      "insider_name": "Godin, André",
+      "latest_role": "Director",
+      "latest_value_cad": 2880.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 2.1177,
+      "price_range_20d": 100.0,
+      "signal_reasons": [
+        "Insider buy $2,880 in 7d (Director)",
+        "Volume 2.1x 20d avg",
+        "Volume spike >2x 20d avg",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "CNRI.V",
+      "grade": "C",
+      "composite_score": 15.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Canadian North Resources Inc.",
+      "insider_name": "Shim, Lee Q.",
+      "latest_role": "Director",
+      "latest_value_cad": 20000.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 2.3473,
+      "price_range_20d": 62.5,
+      "signal_reasons": [
+        "Insider buy $35,600 in 7d (Director)",
+        "Volume 2.3x 20d avg",
+        "Volume spike >2x 20d avg"
+      ]
+    },
+    {
+      "ticker": "RMES.CN",
+      "grade": "C",
+      "composite_score": 14.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Red Metal Resources Ltd.",
+      "insider_name": "Jeffs, Richard Norman",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 60000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.336,
+      "price_range_20d": 25.0,
+      "signal_reasons": [
+        "Insider buy $60,000 in 7d (10%Holder)",
+        "Buy/mktcap ratio 1.6% (very strong signal)",
+        "Volume 1.3x 20d avg"
       ]
     },
     {
@@ -1453,12 +1709,30 @@
       "latest_role": "CEO",
       "latest_value_cad": 34700.0,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.3762,
+      "volume_ratio_5d": 0.7777,
       "price_range_20d": 4.9,
       "signal_reasons": [
-        "Insider buy $34,700 in 7d (CEO)",
         "CEO/CFO buying",
         "Price in tight base (4.9% range)"
+      ]
+    },
+    {
+      "ticker": "PAIN.V",
+      "grade": "C",
+      "composite_score": 14.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Vector Science and Therapeutics Corp. (formerly OpenSesame Acquisition Corp.)",
+      "insider_name": "Starr, James Russell",
+      "latest_role": "CEO",
+      "latest_value_cad": 12925.0,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.8601,
+      "price_range_20d": 45.05,
+      "signal_reasons": [
+        "Insider buy $61,525 in 7d (CEO)",
+        "CEO/CFO buying"
       ]
     },
     {
@@ -1473,8 +1747,8 @@
       "latest_role": "CEO",
       "latest_value_cad": 1233.04,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.5997,
-      "price_range_20d": 32.17,
+      "volume_ratio_5d": 0.5504,
+      "price_range_20d": 31.51,
       "signal_reasons": [
         "Insider buy $90,394 in 7d (CEO)",
         "CEO/CFO buying",
@@ -1482,125 +1756,64 @@
       ]
     },
     {
-      "ticker": "SRC.V",
-      "grade": "C",
-      "composite_score": 14.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Stakeholder Gold Corp.",
-      "insider_name": "Berlet, Christopher James",
-      "latest_role": "CEO",
-      "latest_value_cad": 19150.0,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.6996,
-      "price_range_20d": 10.32,
-      "signal_reasons": [
-        "Insider buy $19,150 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Price in tight base (10.3% range)"
-      ]
-    },
-    {
-      "ticker": "CAN.V",
-      "grade": "C",
-      "composite_score": 14.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "CANADIAN GOLD RESOURCES LTD.",
-      "insider_name": "Goguen, Ronald  J.",
-      "latest_role": "CEO",
-      "latest_value_cad": 800.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.5975,
-      "price_range_20d": 71.43,
-      "signal_reasons": [
-        "Insider buy $3,450 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Buy/mktcap ratio 1.4% (very strong signal)"
-      ]
-    },
-    {
-      "ticker": "URL.CN",
-      "grade": "C",
-      "composite_score": 13.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "NameSilo Technologies Corp.",
-      "insider_name": "Andreola, Gianpaolo Fabrisio",
-      "latest_role": "Director",
-      "latest_value_cad": 7225.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.9689,
-      "price_range_20d": 12.86,
-      "signal_reasons": [
-        "Progressive volume accumulation (3+ days above avg)",
-        "Price in tight base (12.9% range)"
-      ]
-    },
-    {
-      "ticker": "SGML.V",
-      "grade": "C",
-      "composite_score": 13.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Sigma Lithium Corporation",
-      "insider_name": "Freire de Paiva, Marcelo",
-      "latest_role": "Director",
-      "latest_value_cad": 49985.9383,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.9828,
-      "price_range_20d": 41.95,
-      "signal_reasons": [
-        "Insider buy $61,101 in 7d (Director)",
-        "Progressive volume accumulation (3+ days above avg)",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "AUME.V",
+      "ticker": "ECOM.V",
       "grade": "C",
       "composite_score": 13.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Auriginal Mining Corp.",
-      "insider_name": "Cashin, Peter John",
+      "issuer": "Emerge Commerce Ltd.",
+      "insider_name": "Halazon, Ghassan",
       "latest_role": "CEO",
       "latest_value_cad": 2000.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 1.8069,
-      "price_range_20d": 62.5,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 1.619,
+      "price_range_20d": 30.77,
       "signal_reasons": [
         "Insider buy $2,000 in 7d (CEO)",
         "CEO/CFO buying",
-        "Volume 1.8x 20d avg",
-        "Post-drop setup (>20% decline from 30d high)"
+        "Volume 1.6x 20d avg"
       ]
     },
     {
-      "ticker": "BPAI.CN",
+      "ticker": "KALO.V",
       "grade": "C",
       "composite_score": 13.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "BrandPilot AI Inc.",
-      "insider_name": "Szweras, Adam Kelley",
+      "issuer": "Kalo Gold Corp., formerly Kalo Gold Holdings Corp.",
+      "insider_name": "Tucker, Terry Lee",
       "latest_role": "CEO",
-      "latest_value_cad": 13793.85,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.8795,
-      "price_range_20d": 50.0,
+      "latest_value_cad": 46750.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 1.6821,
+      "price_range_20d": 29.41,
       "signal_reasons": [
-        "Insider buy $15,099 in 7d (CEO)",
+        "Insider buy $46,750 in 7d (CEO)",
         "CEO/CFO buying",
-        "Volume 1.9x 20d avg",
-        "Upward momentum +33.3% in 5 days",
+        "Volume 1.7x 20d avg",
         "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "APMI.V",
+      "grade": "C",
+      "composite_score": 13.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Apogee Minerals Ltd.",
+      "insider_name": "Rak, Brady",
+      "latest_role": "CEO",
+      "latest_value_cad": 2000.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 1.6422,
+      "price_range_20d": 33.33,
+      "signal_reasons": [
+        "Insider buy $8,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Volume 1.6x 20d avg"
       ]
     },
     {
@@ -1615,10 +1828,31 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 1800.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.5492,
-      "price_range_20d": 62.5,
+      "volume_ratio_5d": 1.9567,
+      "price_range_20d": 55.56,
       "signal_reasons": [
         "Insider buy $1,800 in 7d (10%Holder)",
+        "Volume 2.0x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Upward momentum +50.0% in 5 days",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "MILI.CN",
+      "grade": "C",
+      "composite_score": 12.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Military Metals Corp. (formerly, X1 Entertainment Group Inc.)",
+      "insider_name": "Olliff, Barry",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 8500.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.5348,
+      "price_range_20d": 40.91,
+      "signal_reasons": [
         "Volume 1.5x 20d avg",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
@@ -1636,129 +1870,71 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 5850.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.7901,
+      "volume_ratio_5d": 1.8511,
       "price_range_20d": 69.23,
       "signal_reasons": [
         "Insider buy $9,750 in 7d (10%Holder)",
-        "Volume 1.8x 20d avg",
-        "Progressive volume accumulation (3+ days above avg)"
+        "Volume 1.9x 20d avg",
+        "Progressive volume accumulation (3+ days above avg)",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "SMP.V",
+      "ticker": "ROAD.CN",
       "grade": "C",
-      "composite_score": 11.0,
+      "composite_score": 12.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Southern Empire Resources Corp.",
-      "insider_name": "Wallster, Dale",
-      "latest_role": "Director",
-      "latest_value_cad": 3640.0000000000005,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.2707,
-      "price_range_20d": 40.0,
-      "signal_reasons": [
-        "Insider buy $3,640 in 7d (Director)",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +42.9% in 5 days"
-      ]
-    },
-    {
-      "ticker": "BLGV.CN",
-      "grade": "C",
-      "composite_score": 11.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Belgravia Hartford Capital Inc. formerly Belgravia Capital International Inc.",
-      "insider_name": "Azodi, Mehdi",
-      "latest_role": "CEO",
-      "latest_value_cad": 370.1,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.6422,
-      "price_range_20d": 47.06,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Upward momentum +6.2% in 5 days"
-      ]
-    },
-    {
-      "ticker": "BKM.V",
-      "grade": "C",
-      "composite_score": 11.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Pacific Booker Minerals Inc.",
-      "insider_name": "Park, John",
-      "latest_role": "Director",
-      "latest_value_cad": 38500.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.9805,
-      "price_range_20d": 24.39,
-      "signal_reasons": [
-        "Insider buy $64,400 in 7d (Director)",
-        "Volume 2.0x 20d avg"
-      ]
-    },
-    {
-      "ticker": "LTV.V",
-      "grade": "C",
-      "composite_score": 11.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "LeoNovus Inc.",
-      "insider_name": "Gaffney, Michael John",
-      "latest_role": "Director",
-      "latest_value_cad": 4848.4,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.4488,
-      "price_range_20d": 83.33,
-      "signal_reasons": [
-        "Insider buy $4,848 in 7d (Director)",
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +50.0% in 5 days"
-      ]
-    },
-    {
-      "ticker": "DMCU.V",
-      "grade": "C",
-      "composite_score": 11.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Domestic Metals Corp.",
-      "insider_name": "Neal, Gordon",
-      "latest_role": "Director",
-      "latest_value_cad": 1050.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.4065,
-      "price_range_20d": 45.45,
-      "signal_reasons": [
-        "Near 20d breakout level (>90% of range)",
-        "Upward momentum +29.4% in 5 days"
-      ]
-    },
-    {
-      "ticker": "GIGA.V",
-      "grade": "C",
-      "composite_score": 11.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "GIGA Metals Corporation",
-      "insider_name": "Lendrum, Scott",
-      "latest_role": "Director",
-      "latest_value_cad": 200.0,
+      "cluster_buying_flag": true,
+      "issuer": "Mineral Road Discovery Inc.",
+      "insider_name": "Mineral Road Partners Inc.",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 87.5,
       "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.9935,
-      "price_range_20d": 20.0,
+      "volume_ratio_5d": 0.1705,
+      "price_range_20d": 22.86,
       "signal_reasons": [
-        "Insider buy $780 in 7d (Director)",
+        "Insider buy $18,625 in 7d (10%Holder)",
+        "Cluster: 8+ transactions in 14d (multi-insider)"
+      ]
+    },
+    {
+      "ticker": "PCU.V",
+      "grade": "C",
+      "composite_score": 11.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Pecoy Copper Corp.",
+      "insider_name": "Zapata, Luis",
+      "latest_role": "Director",
+      "latest_value_cad": 52020.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.2305,
+      "price_range_20d": 26.32,
+      "signal_reasons": [
         "Near 20d breakout level (>90% of range)",
-        "Upward momentum +25.0% in 5 days"
+        "Upward momentum +8.0% in 5 days"
+      ]
+    },
+    {
+      "ticker": "GRAY.CN",
+      "grade": "C",
+      "composite_score": 11.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Graycliff Exploration Limited",
+      "insider_name": "Baker, Jason David",
+      "latest_role": "Director",
+      "latest_value_cad": 5000.099999999999,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 1.264,
+      "price_range_20d": 50.0,
+      "signal_reasons": [
+        "Insider buy $9,167 in 7d (Director)",
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +29.0% in 5 days"
       ]
     },
     {
@@ -1773,71 +1949,69 @@
       "latest_role": "CEO",
       "latest_value_cad": 1250.0,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.3587,
-      "price_range_20d": 62.5,
+      "volume_ratio_5d": 0.0691,
+      "price_range_20d": 46.87,
       "signal_reasons": [
         "Insider buy $1,250 in 7d (CEO)",
         "CEO/CFO buying",
+        "Upward momentum +60.0% in 5 days"
+      ]
+    },
+    {
+      "ticker": "GGI.V",
+      "grade": "C",
+      "composite_score": 11.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Garibaldi Resources Corp.",
+      "insider_name": "REGOCI, Steve James",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 19999.980000000003,
+      "latest_trade_date": "2026-11-20",
+      "volume_ratio_5d": 0.7718,
+      "price_range_20d": 33.33,
+      "signal_reasons": [
+        "Near 20d breakout level (>90% of range)",
         "Upward momentum +20.0% in 5 days"
       ]
     },
     {
-      "ticker": "SOI.V",
+      "ticker": "AFI.CN",
       "grade": "C",
       "composite_score": 11.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Sirios Resources Inc.",
-      "insider_name": "Lepage, Jean-Félix",
+      "issuer": "Affinor Growers Inc.",
+      "insider_name": "Brusatore, Nicholas Gordon",
       "latest_role": "CEO",
-      "latest_value_cad": 10149.44,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.8254,
-      "price_range_20d": 46.38,
+      "latest_value_cad": 27500.0,
+      "latest_trade_date": "2022-03-28",
+      "volume_ratio_5d": 0.7755,
+      "price_range_20d": 71.79,
       "signal_reasons": [
-        "Insider buy $10,149 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Upward momentum +9.3% in 5 days"
+        "Near 20d breakout level (>90% of range)",
+        "Upward momentum +14.7% in 5 days"
       ]
     },
     {
-      "ticker": "HART.V",
+      "ticker": "BIRD.V",
       "grade": "C",
       "composite_score": 11.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "GOLD HART COPPER CORP. formerly 1287409 B.C. Ltd.",
-      "insider_name": "Maresky, Isaac Benjamin",
+      "issuer": "Thunderbird Minerals Corp.",
+      "insider_name": "Newell, John",
       "latest_role": "CEO",
-      "latest_value_cad": 14000.000000000002,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.684,
-      "price_range_20d": 62.5,
+      "latest_value_cad": 1350.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.1238,
+      "price_range_20d": 53.85,
       "signal_reasons": [
         "CEO/CFO buying",
-        "Upward momentum +6.7% in 5 days"
-      ]
-    },
-    {
-      "ticker": "APMI.V",
-      "grade": "C",
-      "composite_score": 10.5,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Apogee Minerals Ltd.",
-      "insider_name": "Rak, Brady",
-      "latest_role": "CEO",
-      "latest_value_cad": 240.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.4893,
-      "price_range_20d": 33.33,
-      "signal_reasons": [
-        "Insider buy $6,000 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Volume 1.5x 20d avg"
+        "Upward momentum +8.3% in 5 days"
       ]
     },
     {
@@ -1855,66 +2029,83 @@
       "volume_ratio_5d": 1.3094,
       "price_range_20d": 53.85,
       "signal_reasons": [
-        "Insider buy $21,650 in 7d (CEO)",
+        "Insider buy $20,925 in 7d (CEO)",
         "CEO/CFO buying",
         "Volume 1.3x 20d avg"
       ]
     },
     {
-      "ticker": "OGO.V",
+      "ticker": "GAL.V",
       "grade": "C",
       "composite_score": 10.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Organto Foods Inc.",
-      "insider_name": "Bromley, Steven Robert",
-      "latest_role": "Director",
-      "latest_value_cad": 8457.5,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.8768,
-      "price_range_20d": 72.0,
+      "issuer": "Galantas Gold Corporation",
+      "insider_name": "Alpayana S.A.C.",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 11250.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.2061,
+      "price_range_20d": 31.58,
       "signal_reasons": [
-        "Insider buy $8,458 in 7d (Director)",
-        "Cluster: 1+ transactions in 14d (multi-insider)",
+        "Insider buy $445,590 in 7d (10%Holder)"
+      ]
+    },
+    {
+      "ticker": "SKP.V",
+      "grade": "C",
+      "composite_score": 10.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "StrikePoint Gold Inc.",
+      "insider_name": "Allen, Michael",
+      "latest_role": "CEO",
+      "latest_value_cad": 15000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.5422,
+      "price_range_20d": 26.67,
+      "signal_reasons": [
+        "Insider buy $29,789 in 7d (CEO)",
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "PML.V",
+      "grade": "C",
+      "composite_score": 10.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Panoro Minerals Ltd.",
+      "insider_name": "Peck, Keith Lawrence",
+      "latest_role": "Director",
+      "latest_value_cad": 170000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.7904,
+      "price_range_20d": 42.86,
+      "signal_reasons": [
+        "Insider buy $170,000 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "ROAD.CN",
-      "grade": "C",
-      "composite_score": 10.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": true,
-      "issuer": "Mineral Road Discovery Inc.",
-      "insider_name": "Mineral Road Partners Inc.",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 87.5,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.2641,
-      "price_range_20d": 25.71,
-      "signal_reasons": [
-        "Insider buy $35,625 in 7d (10%Holder)",
-        "Cluster: 10+ transactions in 14d (multi-insider)"
-      ]
-    },
-    {
-      "ticker": "CPAU.V",
+      "ticker": "GIGA.V",
       "grade": "C",
       "composite_score": 10.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "CopAur Minerals Inc.",
-      "insider_name": "Stewart, Gregory Trevor",
+      "issuer": "GIGA Metals Corporation",
+      "insider_name": "Lendrum, Scott",
       "latest_role": "Director",
-      "latest_value_cad": 3200.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 1.3686,
-      "price_range_20d": 28.57,
+      "latest_value_cad": 112.5,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 1.4006,
+      "price_range_20d": 25.0,
       "signal_reasons": [
-        "Insider buy $6,400 in 7d (Director)",
+        "Insider buy $1,118 in 7d (Director)",
         "Volume 1.4x 20d avg",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
@@ -1923,171 +2114,40 @@
     {
       "ticker": "CGM.V",
       "grade": "C",
-      "composite_score": 10.0,
+      "composite_score": 9.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
       "issuer": "Canadian Goldfields Discovery Corp.",
       "insider_name": "Slusarchuk, Bryan",
       "latest_role": "10%Holder",
-      "latest_value_cad": 80520.00000000001,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.9673,
-      "price_range_20d": 61.54,
+      "latest_value_cad": 1765.2,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.8569,
+      "price_range_20d": 42.86,
       "signal_reasons": [
-        "Insider buy $101,030 in 7d (10%Holder)"
+        "Insider buy $99,420 in 7d (10%Holder)",
+        "Upward momentum +7.7% in 5 days"
       ]
     },
     {
-      "ticker": "LGC.V",
+      "ticker": "BPAI.CN",
       "grade": "C",
-      "composite_score": 10.0,
+      "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Lavras Gold Corp.",
-      "insider_name": "Raykov, Rostislav Christov",
-      "latest_role": "Director",
-      "latest_value_cad": 9950.0,
+      "issuer": "BrandPilot AI Inc.",
+      "insider_name": "Szweras, Adam Kelley",
+      "latest_role": "CEO",
+      "latest_value_cad": 13793.85,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.5336,
-      "price_range_20d": 52.11,
+      "volume_ratio_5d": 1.0452,
+      "price_range_20d": 50.0,
       "signal_reasons": [
-        "Insider buy $125,960 in 7d (Director)"
-      ]
-    },
-    {
-      "ticker": "XGC.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Xali Gold Corp.",
-      "insider_name": "Freeze, Joanne",
-      "latest_role": "CEO",
-      "latest_value_cad": 5700.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.6558,
-      "price_range_20d": 26.32,
-      "signal_reasons": [
-        "Insider buy $7,500 in 7d (CEO)",
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "WRLG.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "West Red Lake Gold Mines Ltd.",
-      "insider_name": "Ruptash-Stauffer, Jaclyn",
-      "latest_role": "CEO",
-      "latest_value_cad": 1428.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.7599,
-      "price_range_20d": 32.8,
-      "signal_reasons": [
-        "Insider buy $1,428 in 7d (CEO)",
+        "Insider buy $15,099 in 7d (CEO)",
         "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "WSR.CN",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Western Star Resources Inc.",
-      "insider_name": "Morgan, Blake",
-      "latest_role": "CEO",
-      "latest_value_cad": 1150.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.9524,
-      "price_range_20d": 51.92,
-      "signal_reasons": [
-        "Insider buy $1,150 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Upward momentum +23.8% in 5 days",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "UVC.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "ILLUMISOFT LIGHTING CORP.",
-      "insider_name": "Agahi, Ehsan",
-      "latest_role": "CEO",
-      "latest_value_cad": 2392.5,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.3242,
-      "price_range_20d": 23.53,
-      "signal_reasons": [
-        "Insider buy $13,562 in 7d (CEO)",
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "SXL.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Slam Exploration Ltd.",
-      "insider_name": "Gravel, Jimmy",
-      "latest_role": "CEO",
-      "latest_value_cad": 4770.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.2728,
-      "price_range_20d": 20.0,
-      "signal_reasons": [
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "ZAU.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Zodiac Gold Inc. (formerly 1329306 B.C. Ltd.)",
-      "insider_name": "Richards, Brett Allan",
-      "latest_role": "Director",
-      "latest_value_cad": 50005.7853,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.3901,
-      "price_range_20d": 25.45,
-      "signal_reasons": [
-        "Insider buy $50,006 in 7d (Director)"
-      ]
-    },
-    {
-      "ticker": "BIRD.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Thunderbird Minerals Corp.",
-      "insider_name": "Newell, John",
-      "latest_role": "CEO",
-      "latest_value_cad": 1350.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.0089,
-      "price_range_20d": 54.17,
-      "signal_reasons": [
-        "Insider buy $1,350 in 7d (CEO)",
-        "CEO/CFO buying",
+        "Upward momentum +33.3% in 5 days",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -2112,21 +2172,23 @@
       ]
     },
     {
-      "ticker": "ASHL.CN",
+      "ticker": "CN.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "ASHLEY GOLD CORP.",
-      "insider_name": "Komavli, Noah",
+      "issuer": "CONDOR RESOURCES INC.",
+      "insider_name": "Larkin, Paul Anthony",
       "latest_role": "CEO",
-      "latest_value_cad": 6000.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.449,
-      "price_range_20d": 45.45,
+      "latest_value_cad": 140.0,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.7709,
+      "price_range_20d": 100.0,
       "signal_reasons": [
+        "Insider buy $1,190 in 7d (CEO)",
         "CEO/CFO buying",
+        "Upward momentum +14.3% in 5 days",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -2142,9 +2204,29 @@
       "latest_role": "CEO",
       "latest_value_cad": 36000.0,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.594,
-      "price_range_20d": 26.15,
+      "volume_ratio_5d": 0.5667,
+      "price_range_20d": 27.87,
       "signal_reasons": [
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "BRON.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Bronco Resources Corp.",
+      "insider_name": "Rishy-Maharaj, Devindranath",
+      "latest_role": "CEO",
+      "latest_value_cad": 2475.0,
+      "latest_trade_date": "2026-12-07",
+      "volume_ratio_5d": 1.1044,
+      "price_range_20d": 42.86,
+      "signal_reasons": [
+        "Insider buy $2,475 in 7d (CEO)",
         "CEO/CFO buying",
         "Post-drop setup (>20% decline from 30d high)"
       ]
@@ -2161,28 +2243,29 @@
       "latest_role": "CEO",
       "latest_value_cad": 1922.3999999999999,
       "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.6966,
-      "price_range_20d": 27.45,
+      "volume_ratio_5d": 1.0163,
+      "price_range_20d": 28.87,
       "signal_reasons": [
         "CEO/CFO buying"
       ]
     },
     {
-      "ticker": "ENA.V",
+      "ticker": "BLGV.CN",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Enablence Technologies Inc.",
-      "insider_name": "PIPER, ROBERT WARREN",
+      "issuer": "Belgravia Hartford Capital Inc. formerly Belgravia Capital International Inc.",
+      "insider_name": "Azodi, Mehdi",
       "latest_role": "CEO",
-      "latest_value_cad": 32400.000000000004,
+      "latest_value_cad": 370.1,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.549,
-      "price_range_20d": 31.33,
+      "volume_ratio_5d": 0.4776,
+      "price_range_20d": 50.0,
       "signal_reasons": [
-        "CEO/CFO buying"
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -2197,67 +2280,352 @@
       "latest_role": "CEO",
       "latest_value_cad": 1800.0,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 1.1691,
+      "volume_ratio_5d": 1.1537,
+      "price_range_20d": 38.46,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "RSG.CN",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Rocky Shore Gold Ltd.",
+      "insider_name": "Howlett, Brian",
+      "latest_role": "CEO",
+      "latest_value_cad": 2800.0000000000005,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.6391,
       "price_range_20d": 61.54,
       "signal_reasons": [
-        "Insider buy $1,800 in 7d (CEO)",
+        "Insider buy $3,850 in 7d (CEO)",
         "CEO/CFO buying",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "SOMA.V",
+      "ticker": "NSU.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Soma Gold Corp.",
-      "insider_name": "Hui, Wylie",
+      "issuer": "North Shore Uranium Ltd.",
+      "insider_name": "Clements, Brooke P.",
       "latest_role": "CEO",
-      "latest_value_cad": 7200.0,
+      "latest_value_cad": 1400.0000000000002,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.0863,
-      "price_range_20d": 53.73,
+      "volume_ratio_5d": 1.0123,
+      "price_range_20d": 37.5,
       "signal_reasons": [
         "CEO/CFO buying",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "PCU.V",
+      "ticker": "OGW.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Pecoy Copper Corp.",
-      "insider_name": "Zapata, Luis",
-      "latest_role": "Director",
-      "latest_value_cad": 52020.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.3167,
-      "price_range_20d": 27.47,
+      "issuer": "Ongwe Minerals Inc. (formerly Great Quest Gold Ltd.)",
+      "insider_name": "Underwood, David Tilford",
+      "latest_role": "CEO",
+      "latest_value_cad": 23000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.4788,
+      "price_range_20d": 64.77,
       "signal_reasons": [
-        "Insider buy $52,020 in 7d (Director)"
+        "Insider buy $23,000 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "NTMC.CN",
+      "ticker": "UVC.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Neotech Metals Corp.",
-      "insider_name": "Glazier, Reagan",
+      "issuer": "ILLUMISOFT LIGHTING CORP.",
+      "insider_name": "Agahi, Ehsan",
       "latest_role": "CEO",
-      "latest_value_cad": 2400.0,
-      "latest_trade_date": "2026-11-27",
-      "volume_ratio_5d": 0.4124,
-      "price_range_20d": 39.47,
+      "latest_value_cad": 2392.5,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.4002,
+      "price_range_20d": 23.81,
+      "signal_reasons": [
+        "Insider buy $13,562 in 7d (CEO)",
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "XGC.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Xali Gold Corp.",
+      "insider_name": "Freeze, Joanne",
+      "latest_role": "CEO",
+      "latest_value_cad": 5700.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.7077,
+      "price_range_20d": 27.78,
+      "signal_reasons": [
+        "Insider buy $5,700 in 7d (CEO)",
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "SIG.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "SITKA GOLD CORP.",
+      "insider_name": "AngloGold Canada Ltd.",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 47765085.15,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.7589,
+      "price_range_20d": 42.55,
+      "signal_reasons": [
+        "Buy/mktcap ratio 20.4% (very strong signal)"
+      ]
+    },
+    {
+      "ticker": "ENA.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Enablence Technologies Inc.",
+      "insider_name": "PIPER, ROBERT WARREN",
+      "latest_role": "CEO",
+      "latest_value_cad": 32400.000000000004,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.3183,
+      "price_range_20d": 31.07,
       "signal_reasons": [
         "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "CISC.CN",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Ciscom Corp.",
+      "insider_name": "Pepin, Michel",
+      "latest_role": "CEO",
+      "latest_value_cad": 1360.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.4509,
+      "price_range_20d": 53.85,
+      "signal_reasons": [
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "LTV.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "LeoNovus Inc.",
+      "insider_name": "Gaffney, Michael John",
+      "latest_role": "Director",
+      "latest_value_cad": 4848.4,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 0.3791,
+      "price_range_20d": 66.67,
+      "signal_reasons": [
+        "Insider buy $4,848 in 7d (Director)",
+        "Near 20d breakout level (>90% of range)"
+      ]
+    },
+    {
+      "ticker": "GMV.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "GMV Minerals Inc.",
+      "insider_name": "MacLennan, Alistair",
+      "latest_role": "CEO",
+      "latest_value_cad": 2730.0,
+      "latest_trade_date": "2026-12-02",
+      "volume_ratio_5d": 0.1281,
+      "price_range_20d": 33.33,
+      "signal_reasons": [
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "HEAL.CN",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "RESTART LIFE SCIENCES CORP.",
+      "insider_name": "Loutskou, Steve",
+      "latest_role": "CEO",
+      "latest_value_cad": 100.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.0502,
+      "price_range_20d": 50.0,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "HC.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Hypercharge Networks Corp.",
+      "insider_name": "Aaronson, David",
+      "latest_role": "CEO",
+      "latest_value_cad": 42500.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.3516,
+      "price_range_20d": 23.53,
+      "signal_reasons": [
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "GAMA.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Gamma Resources Ltd. formerly Gabo Mining Ltd.",
+      "insider_name": "Messler, Charles Connor",
+      "latest_role": "CEO",
+      "latest_value_cad": 2800.0000000000005,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 1.006,
+      "price_range_20d": 50.0,
+      "signal_reasons": [
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "HART.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "GOLD HART COPPER CORP. formerly 1287409 B.C. Ltd.",
+      "insider_name": "Maresky, Isaac Benjamin",
+      "latest_role": "CEO",
+      "latest_value_cad": 14000.000000000002,
+      "latest_trade_date": "2026-12-01",
+      "volume_ratio_5d": 0.6271,
+      "price_range_20d": 71.43,
+      "signal_reasons": [
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "GRL.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "GreenLight Metals Inc.",
+      "insider_name": "Filgate, Matthew",
+      "latest_role": "CEO",
+      "latest_value_cad": 2970.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.906,
+      "price_range_20d": 41.38,
+      "signal_reasons": [
+        "Insider buy $2,970 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "GHRT.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Greenheart Gold Inc.",
+      "insider_name": "Flegg, Douglas",
+      "latest_role": "CEO",
+      "latest_value_cad": 46800.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 1.0965,
+      "price_range_20d": 29.09,
+      "signal_reasons": [
+        "Insider buy $46,800 in 7d (CEO)",
+        "CEO/CFO buying"
+      ]
+    },
+    {
+      "ticker": "LEAP.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "QUANTUM CRITICAL METALS CORP.",
+      "insider_name": "Kiesman, Marcy Marie",
+      "latest_role": "CEO",
+      "latest_value_cad": 2625.0000000000005,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.0603,
+      "price_range_20d": 57.14,
+      "signal_reasons": [
+        "Insider buy $2,625 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "INTR.V",
+      "grade": "C",
+      "composite_score": 8.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Intrepid Metals Corp.",
+      "insider_name": "Brophy, Kenneth",
+      "latest_role": "CEO",
+      "latest_value_cad": 8250.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.0793,
+      "price_range_20d": 35.19,
+      "signal_reasons": [
+        "Insider buy $8,250 in 7d (CEO)",
+        "CEO/CFO buying",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -2281,367 +2649,59 @@
       ]
     },
     {
-      "ticker": "LEAP.V",
+      "ticker": "SUM.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "QUANTUM CRITICAL METALS CORP.",
-      "insider_name": "Kiesman, Marcy Marie",
+      "issuer": "Summit Royalties Ltd.",
+      "insider_name": "Clark, Drew",
       "latest_role": "CEO",
-      "latest_value_cad": 2625.0000000000005,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.1366,
-      "price_range_20d": 57.14,
+      "latest_value_cad": 5500.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.6597,
+      "price_range_20d": 34.21,
       "signal_reasons": [
-        "Insider buy $2,625 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "CN.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "CONDOR RESOURCES INC.",
-      "insider_name": "Larkin, Paul Anthony",
-      "latest_role": "CEO",
-      "latest_value_cad": 140.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.7536,
-      "price_range_20d": 88.89,
-      "signal_reasons": [
-        "Insider buy $8,330 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Upward momentum +12.5% in 5 days",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "CENT.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Centauri Minerals Inc.",
-      "insider_name": "Ramshaw, Doug",
-      "latest_role": "Director",
-      "latest_value_cad": 4475.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.428,
-      "price_range_20d": 26.37,
-      "signal_reasons": [
-        "Near 20d breakout level (>90% of range)"
-      ]
-    },
-    {
-      "ticker": "BRON.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Bronco Resources Corp.",
-      "insider_name": "Rishy-Maharaj, Devindranath",
-      "latest_role": "CEO",
-      "latest_value_cad": 2475.0,
-      "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 1.1024,
-      "price_range_20d": 42.86,
-      "signal_reasons": [
-        "Insider buy $2,475 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "ECOM.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Emerge Commerce Ltd.",
-      "insider_name": "Halazon, Ghassan",
-      "latest_role": "CEO",
-      "latest_value_cad": 2000.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.3618,
-      "price_range_20d": 30.77,
-      "signal_reasons": [
-        "Insider buy $6,500 in 7d (CEO)",
+        "Insider buy $5,500 in 7d (CEO)",
         "CEO/CFO buying"
       ]
     },
     {
-      "ticker": "NSU.V",
+      "ticker": "WRLG.V",
       "grade": "C",
       "composite_score": 8.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "North Shore Uranium Ltd.",
-      "insider_name": "Clements, Brooke P.",
+      "issuer": "West Red Lake Gold Mines Ltd.",
+      "insider_name": "Ruptash-Stauffer, Jaclyn",
       "latest_role": "CEO",
-      "latest_value_cad": 1400.0000000000002,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.9209,
-      "price_range_20d": 37.5,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "INTR.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Intrepid Metals Corp.",
-      "insider_name": "Brophy, Kenneth",
-      "latest_role": "CEO",
-      "latest_value_cad": 8250.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.7296,
-      "price_range_20d": 31.58,
-      "signal_reasons": [
-        "Insider buy $8,250 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "HC.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Hypercharge Networks Corp.",
-      "insider_name": "Aaronson, David",
-      "latest_role": "CEO",
-      "latest_value_cad": 42500.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.3916,
-      "price_range_20d": 23.53,
-      "signal_reasons": [
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "HAY.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Hayasa Metals Inc.",
-      "insider_name": "Moore, Dennis",
-      "latest_role": "CEO",
-      "latest_value_cad": 1450.0,
-      "latest_trade_date": "2026-12-05",
-      "volume_ratio_5d": 1.2595,
-      "price_range_20d": 75.0,
-      "signal_reasons": [
-        "Insider buy $1,450 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "GAMA.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Gamma Resources Ltd. formerly Gabo Mining Ltd.",
-      "insider_name": "Messler, Charles Connor",
-      "latest_role": "CEO",
-      "latest_value_cad": 2800.0000000000005,
+      "latest_value_cad": 1428.0,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.9998,
-      "price_range_20d": 50.0,
-      "signal_reasons": [
-        "Insider buy $2,800 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "GHRT.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Greenheart Gold Inc.",
-      "insider_name": "Denis, Kristopher",
-      "latest_role": "CEO",
-      "latest_value_cad": 3875.9999999999995,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 1.1471,
-      "price_range_20d": 28.07,
-      "signal_reasons": [
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "GRL.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "GreenLight Metals Inc.",
-      "insider_name": "Filgate, Matthew",
-      "latest_role": "CEO",
-      "latest_value_cad": 2970.0,
-      "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.759,
-      "price_range_20d": 42.86,
-      "signal_reasons": [
-        "Insider buy $2,970 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "GMV.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "GMV Minerals Inc.",
-      "insider_name": "MacLennan, Alistair",
-      "latest_role": "CEO",
-      "latest_value_cad": 2730.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.1719,
-      "price_range_20d": 33.33,
-      "signal_reasons": [
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "IOT.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Innovotech Inc.",
-      "insider_name": "Timourian, James Gregory",
-      "latest_role": "CEO",
-      "latest_value_cad": 750.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.7745,
-      "price_range_20d": 50.0,
-      "signal_reasons": [
-        "CEO/CFO buying"
-      ]
-    },
-    {
-      "ticker": "SIG.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "SITKA GOLD CORP.",
-      "insider_name": "AngloGold Canada Ltd.",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 47765085.15,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.7173,
-      "price_range_20d": 42.11,
-      "signal_reasons": [
-        "Buy/mktcap ratio 20.2% (very strong signal)"
-      ]
-    },
-    {
-      "ticker": "PUMA.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Puma Exploration Inc.",
-      "insider_name": "Robillard, Marcel",
-      "latest_role": "CEO",
-      "latest_value_cad": 400.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.724,
-      "price_range_20d": 37.5,
+      "volume_ratio_5d": 0.9139,
+      "price_range_20d": 37.14,
       "signal_reasons": [
         "CEO/CFO buying",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "SCLT.V",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Searchlight Resources Inc.",
-      "insider_name": "Wallace, Stephen",
-      "latest_role": "CEO",
-      "latest_value_cad": 900.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.7414,
-      "price_range_20d": 56.25,
-      "signal_reasons": [
-        "CEO/CFO buying",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "RSG.CN",
-      "grade": "C",
-      "composite_score": 8.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Rocky Shore Gold Ltd.",
-      "insider_name": "Howlett, Brian",
-      "latest_role": "CEO",
-      "latest_value_cad": 2800.0000000000005,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.8282,
-      "price_range_20d": 57.14,
-      "signal_reasons": [
-        "Insider buy $3,850 in 7d (CEO)",
-        "CEO/CFO buying",
-        "Upward momentum +7.7% in 5 days",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "MILI.CN",
+      "ticker": "BBB.V",
       "grade": "C",
       "composite_score": 7.5,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Military Metals Corp. (formerly, X1 Entertainment Group Inc.)",
-      "insider_name": "Olliff, Barry",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 8500.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.9855,
-      "price_range_20d": 30.43,
+      "issuer": "Brixton Metals Corporation",
+      "insider_name": "Chen, Luogang",
+      "latest_role": "Director",
+      "latest_value_cad": 1750.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.9518,
+      "price_range_20d": 52.86,
       "signal_reasons": [
-        "Insider buy $8,500 in 7d (10%Holder)",
+        "Insider buy $3,700 in 7d (Director)",
         "Progressive volume accumulation (3+ days above avg)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
@@ -2658,8 +2718,8 @@
       "latest_role": "Director",
       "latest_value_cad": 14499.999999999998,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 1.0322,
-      "price_range_20d": 31.67,
+      "volume_ratio_5d": 0.956,
+      "price_range_20d": 32.14,
       "signal_reasons": [
         "Insider buy $14,500 in 7d (Director)",
         "Progressive volume accumulation (3+ days above avg)",
@@ -2667,21 +2727,58 @@
       ]
     },
     {
-      "ticker": "CCMI.V",
+      "ticker": "IMR.V",
+      "grade": "C",
+      "composite_score": 7.5,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "iMetal Resources Inc.",
+      "insider_name": "DHILLON, SATVIR SINGH SAF",
+      "latest_role": "Director",
+      "latest_value_cad": 1200.0,
+      "latest_trade_date": "2026-12-02",
+      "volume_ratio_5d": 0.8896,
+      "price_range_20d": 41.67,
+      "signal_reasons": [
+        "Progressive volume accumulation (3+ days above avg)"
+      ]
+    },
+    {
+      "ticker": "YMC.CN",
       "grade": "C",
       "composite_score": 6.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Canadian Critical Minerals Inc.",
-      "insider_name": "Morgan, John Robert",
-      "latest_role": "Director",
-      "latest_value_cad": 100000.01,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.2399,
-      "price_range_20d": 50.0,
+      "issuer": "Yukon Metals Corp.",
+      "insider_name": "wolverton, mark frank",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 1837.4999999999998,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.7812,
+      "price_range_20d": 71.87,
       "signal_reasons": [
-        "Buy/mktcap ratio 1.5% (very strong signal)",
+        "Insider buy $53,770 in 7d (10%Holder)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "SGML.V",
+      "grade": "C",
+      "composite_score": 6.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Sigma Lithium Corporation",
+      "insider_name": "Freire de Paiva, Marcelo",
+      "latest_role": "Director",
+      "latest_value_cad": 49985.9383,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.9039,
+      "price_range_20d": 37.48,
+      "signal_reasons": [
+        "Insider buy $61,101 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -2697,7 +2794,7 @@
       "latest_role": "Director",
       "latest_value_cad": 17820.0,
       "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.6445,
+      "volume_ratio_5d": 0.7189,
       "price_range_20d": 7.12,
       "signal_reasons": [
         "Insider buy $17,820 in 7d (Director)",
@@ -2707,7 +2804,7 @@
     {
       "ticker": "PRG.V",
       "grade": "C",
-      "composite_score": 5.5,
+      "composite_score": 5.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
@@ -2716,115 +2813,105 @@
       "latest_role": "Director",
       "latest_value_cad": 25600.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 1.348,
-      "price_range_20d": 25.0,
+      "volume_ratio_5d": 1.8019,
+      "price_range_20d": 23.08,
       "signal_reasons": [
         "Insider buy $25,600 in 7d (Director)",
-        "Volume 1.3x 20d avg",
-        "Upward momentum +9.1% in 5 days"
+        "Volume 1.8x 20d avg"
       ]
     },
     {
-      "ticker": "PKT.V",
+      "ticker": "CPAU.V",
       "grade": "C",
-      "composite_score": 4.0,
+      "composite_score": 5.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Parkit Enterprise Inc.",
-      "insider_name": "Dunkley, Bradley Roy",
+      "issuer": "CopAur Minerals Inc.",
+      "insider_name": "Stewart, Gregory Trevor",
       "latest_role": "Director",
-      "latest_value_cad": 76094.7264,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 1.0532,
-      "price_range_20d": 10.06,
+      "latest_value_cad": 3200.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 1.8775,
+      "price_range_20d": 28.57,
       "signal_reasons": [
-        "Price in tight base (10.1% range)"
+        "Insider buy $3,200 in 7d (Director)",
+        "Volume 1.9x 20d avg"
       ]
     },
     {
-      "ticker": "IMR.V",
+      "ticker": "PA.V",
       "grade": "C",
       "composite_score": 3.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "iMetal Resources Inc.",
-      "insider_name": "DHILLON, SATVIR SINGH SAF",
+      "issuer": "Palamina Corp.",
+      "insider_name": "Thomson, Andrew",
       "latest_role": "Director",
-      "latest_value_cad": 1200.0,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.678,
-      "price_range_20d": 38.46,
+      "latest_value_cad": 1687.5,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.2503,
+      "price_range_20d": 53.33,
       "signal_reasons": [
-        "Upward momentum +8.3% in 5 days"
+        "Insider buy $5,188 in 7d (Director)",
+        "Upward momentum +7.1% in 5 days"
       ]
     },
     {
-      "ticker": "VRY.V",
+      "ticker": "SMP.V",
       "grade": "C",
-      "composite_score": 2.0,
+      "composite_score": 3.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Petro-Victory Energy Corp.",
-      "insider_name": "Gonzalez, Richard",
+      "issuer": "Southern Empire Resources Corp.",
+      "insider_name": "Wallster, Dale",
       "latest_role": "Director",
-      "latest_value_cad": 5022.5,
-      "latest_trade_date": "2026-11-30",
-      "volume_ratio_5d": 0.9542,
-      "price_range_20d": 38.24,
-      "signal_reasons": []
-    },
-    {
-      "ticker": "WEB.V",
-      "grade": "C",
-      "composite_score": 2.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Westbridge Renewable Energy Corp.",
-      "insider_name": "del Tufo, Riccardo",
-      "latest_role": "Director",
-      "latest_value_cad": 2370.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.6667,
-      "price_range_20d": 17.65,
-      "signal_reasons": []
-    },
-    {
-      "ticker": "ELEC.V",
-      "grade": "C",
-      "composite_score": 2.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Electric Royalties Ltd. (formerly Rebel Capital Inc.)",
-      "insider_name": "Lindsay, Craig Thomas",
-      "latest_role": "Director",
-      "latest_value_cad": 8625.0,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 1.0694,
-      "price_range_20d": 17.39,
+      "latest_value_cad": 3640.0000000000005,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.6145,
+      "price_range_20d": 44.44,
       "signal_reasons": [
-        "Insider buy $8,625 in 7d (Director)"
+        "Upward momentum +28.6% in 5 days"
       ]
     },
     {
-      "ticker": "VRDN.CN",
+      "ticker": "JUSH.CN",
       "grade": "C",
-      "composite_score": 2.0,
+      "composite_score": 3.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Viridian Metals Inc.",
-      "insider_name": "Bowles, Lee Phillip",
+      "issuer": "Jushi Holdings Inc.",
+      "insider_name": "Arsenault, Denis",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 11000.0,
+      "latest_trade_date": "2026-12-07",
+      "volume_ratio_5d": 0.5768,
+      "price_range_20d": 32.46,
+      "signal_reasons": [
+        "Insider buy $11,000 in 7d (10%Holder)",
+        "Upward momentum +5.6% in 5 days"
+      ]
+    },
+    {
+      "ticker": "DB.V",
+      "grade": "C",
+      "composite_score": 3.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Decibel Cannabis Company Inc.",
+      "insider_name": "Dym, Shawn Lawrence",
       "latest_role": "Director",
-      "latest_value_cad": 340.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.5679,
-      "price_range_20d": 17.65,
-      "signal_reasons": []
+      "latest_value_cad": 3800.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 0.6379,
+      "price_range_20d": 16.76,
+      "signal_reasons": [
+        "Upward momentum +5.3% in 5 days"
+      ]
     },
     {
       "ticker": "BAG.V",
@@ -2836,29 +2923,45 @@
       "issuer": "Blende Silver Corp.",
       "insider_name": "Kennedy, Thomas John",
       "latest_role": "CEO",
-      "latest_value_cad": 5000.0,
+      "latest_value_cad": 7500.0,
       "latest_trade_date": "2026-10-13",
-      "volume_ratio_5d": 0.6809,
-      "price_range_20d": 40.0,
+      "volume_ratio_5d": 0.6698,
+      "price_range_20d": 43.75,
       "signal_reasons": []
     },
     {
-      "ticker": "ACDX.CN",
+      "ticker": "ANON.CN",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "American Copper Development Corporation",
-      "insider_name": "Bowering, Andrew William",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 15800.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.6967,
-      "price_range_20d": 121.74,
+      "issuer": "Anonymous Intelligence Company Inc.",
+      "insider_name": "Kowbel, Kevin",
+      "latest_role": "Director",
+      "latest_value_cad": 19800.0,
+      "latest_trade_date": "2026-10-07",
+      "volume_ratio_5d": 0.4048,
+      "price_range_20d": 81.25,
       "signal_reasons": [
         "Post-drop setup (>20% decline from 30d high)"
       ]
+    },
+    {
+      "ticker": "AZEM.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Arizona Eagle Mining Corp. (formerly Core Nickel Corp.)",
+      "insider_name": "Reid, Paul Gregory",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 2440.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.9768,
+      "price_range_20d": 47.92,
+      "signal_reasons": []
     },
     {
       "ticker": "CTV.V",
@@ -2872,44 +2975,28 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 240.0,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.3961,
-      "price_range_20d": 44.44,
+      "volume_ratio_5d": 0.4957,
+      "price_range_20d": 55.56,
       "signal_reasons": [
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "DB.V",
+      "ticker": "CENT.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Decibel Cannabis Company Inc.",
-      "insider_name": "Dym, Shawn Lawrence",
+      "issuer": "Centauri Minerals Inc.",
+      "insider_name": "Ramshaw, Doug",
       "latest_role": "Director",
-      "latest_value_cad": 3800.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.5018,
-      "price_range_20d": 16.76,
-      "signal_reasons": []
-    },
-    {
-      "ticker": "BY.CN",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Beyond Minerals Inc.",
-      "insider_name": "Marrelli, Carmelo",
-      "latest_role": "CEO",
-      "latest_value_cad": 1840.0,
-      "latest_trade_date": "2026-11-25",
-      "volume_ratio_5d": 0.2141,
-      "price_range_20d": 75.0,
+      "latest_value_cad": 4400.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.5524,
+      "price_range_20d": 28.24,
       "signal_reasons": [
-        "Post-drop setup (>20% decline from 30d high)"
+        "Insider buy $4,400 in 7d (Director)"
       ]
     },
     {
@@ -2924,28 +3011,10 @@
       "latest_role": "Director",
       "latest_value_cad": 1320.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.9408,
-      "price_range_20d": 25.0,
+      "volume_ratio_5d": 1.1324,
+      "price_range_20d": 18.75,
       "signal_reasons": [
-        "Insider buy $6,890 in 7d (Director)"
-      ]
-    },
-    {
-      "ticker": "ANON.CN",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Anonymous Intelligence Company Inc.",
-      "insider_name": "Kowbel, Kevin",
-      "latest_role": "Director",
-      "latest_value_cad": 19800.0,
-      "latest_trade_date": "2026-10-07",
-      "volume_ratio_5d": 0.3847,
-      "price_range_20d": 87.5,
-      "signal_reasons": [
-        "Post-drop setup (>20% decline from 30d high)"
+        "Insider buy $3,606 in 7d (Director)"
       ]
     },
     {
@@ -2960,27 +3029,63 @@
       "latest_role": "Director",
       "latest_value_cad": 20.0,
       "latest_trade_date": "2026-11-24",
-      "volume_ratio_5d": 0.1627,
-      "price_range_20d": 50.0,
-      "signal_reasons": [
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
+      "volume_ratio_5d": 0.18,
+      "price_range_20d": 40.0,
+      "signal_reasons": []
     },
     {
-      "ticker": "ENCR.CN",
+      "ticker": "EXN.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Encore Technologies Corp.",
-      "insider_name": "Sroka, Matthew",
+      "issuer": "Excellon Resources Inc.",
+      "insider_name": "Lindsay, Craig Thomas",
       "latest_role": "Director",
-      "latest_value_cad": 2070.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.0,
-      "price_range_20d": 56.52,
+      "latest_value_cad": 20500.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.5205,
+      "price_range_20d": 36.84,
       "signal_reasons": [
+        "Insider buy $20,500 in 7d (Director)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "ELEC.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Electric Royalties Ltd. (formerly Rebel Capital Inc.)",
+      "insider_name": "Lindsay, Craig Thomas",
+      "latest_role": "Director",
+      "latest_value_cad": 8625.0,
+      "latest_trade_date": "2026-12-08",
+      "volume_ratio_5d": 1.1508,
+      "price_range_20d": 18.18,
+      "signal_reasons": [
+        "Insider buy $8,625 in 7d (Director)"
+      ]
+    },
+    {
+      "ticker": "DHB.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Delivra Health Brands Inc.",
+      "insider_name": "Barrett, John",
+      "latest_role": "Director",
+      "latest_value_cad": 162.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 1.0807,
+      "price_range_20d": 28.57,
+      "signal_reasons": [
+        "Insider buy $834 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -3003,21 +3108,42 @@
       ]
     },
     {
-      "ticker": "MLP.V",
+      "ticker": "HPQ.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Millennial Potash Corp.",
-      "insider_name": "Jennings, Ross",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 39609.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.5175,
-      "price_range_20d": 39.11,
+      "issuer": "HPQ SILICON INC.",
+      "insider_name": "Smith, Peter Henderson",
+      "latest_role": "Director",
+      "latest_value_cad": 150000.0,
+      "latest_trade_date": "2026-12-03",
+      "volume_ratio_5d": 1.1725,
+      "price_range_20d": 75.0,
       "signal_reasons": [
-        "Insider buy $39,609 in 7d (10%Holder)"
+        "Upward momentum +14.3% in 5 days",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "KDOZ.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Kidoz Inc.",
+      "insider_name": "Williams, Tryon",
+      "latest_role": "Director",
+      "latest_value_cad": 5400.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.9051,
+      "price_range_20d": 66.67,
+      "signal_reasons": [
+        "Insider buy $5,400 in 7d (Director)",
+        "Upward momentum +5.9% in 5 days",
+        "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
@@ -3032,28 +3158,28 @@
       "latest_role": "Director",
       "latest_value_cad": 1260.0000000000002,
       "latest_trade_date": "2026-04-08",
-      "volume_ratio_5d": 1.1843,
+      "volume_ratio_5d": 0.6482,
       "price_range_20d": 25.0,
       "signal_reasons": [
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "JUSH.CN",
+      "ticker": "METG.CN",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Jushi Holdings Inc.",
-      "insider_name": "Arsenault, Denis",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 11000.0,
+      "issuer": "Metaguest.ai Incorporated",
+      "insider_name": "Keddy, Colin Malcom Lloyd",
+      "latest_role": "Director",
+      "latest_value_cad": 200.0,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 0.6968,
-      "price_range_20d": 33.64,
+      "volume_ratio_5d": 0.0232,
+      "price_range_20d": 128.57,
       "signal_reasons": [
-        "Insider buy $11,000 in 7d (10%Holder)"
+        "Insider buy $200 in 7d (Director)"
       ]
     },
     {
@@ -3068,26 +3194,26 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 1948.96,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.609,
-      "price_range_20d": 47.83,
+      "volume_ratio_5d": 0.6319,
+      "price_range_20d": 52.38,
       "signal_reasons": []
     },
     {
-      "ticker": "KDOZ.V",
+      "ticker": "GRI.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Kidoz Inc.",
-      "insider_name": "Williams, Tryon",
+      "issuer": "Galore Resources Inc.",
+      "insider_name": "Troup, Charles",
       "latest_role": "Director",
-      "latest_value_cad": 5400.0,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.9014,
-      "price_range_20d": 66.67,
+      "latest_value_cad": 100.0,
+      "latest_trade_date": "2026-12-14",
+      "volume_ratio_5d": 0.0,
+      "price_range_20d": 100.0,
       "signal_reasons": [
-        "Insider buy $5,400 in 7d (Director)",
+        "Insider buy $100 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -3101,48 +3227,31 @@
       "issuer": "First Tellurium Corp., Formerly Deer Horn Capital Inc.",
       "insider_name": "Docherty, Tyrone Mark",
       "latest_role": "Director",
-      "latest_value_cad": 2700.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.4035,
-      "price_range_20d": 37.04,
+      "latest_value_cad": 1080.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.3742,
+      "price_range_20d": 38.46,
       "signal_reasons": [
-        "Insider buy $2,700 in 7d (Director)",
+        "Insider buy $3,780 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "GAL.V",
+      "ticker": "FRDM.CN",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Galantas Gold Corporation",
-      "insider_name": "Alpayana S.A.C.",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 31920.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.1674,
-      "price_range_20d": 30.77,
-      "signal_reasons": []
-    },
-    {
-      "ticker": "EXN.V",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Excellon Resources Inc.",
-      "insider_name": "Lindsay, Craig Thomas",
+      "issuer": "Freedom Gold Corp.",
+      "insider_name": "Gravel, Jimmy",
       "latest_role": "Director",
-      "latest_value_cad": 20500.0,
+      "latest_value_cad": 625.0,
       "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 0.4641,
-      "price_range_20d": 35.0,
+      "volume_ratio_5d": 0.8485,
+      "price_range_20d": 44.0,
       "signal_reasons": [
-        "Insider buy $20,500 in 7d (Director)",
-        "Post-drop setup (>20% decline from 30d high)"
+        "Insider buy $625 in 7d (Director)"
       ]
     },
     {
@@ -3157,62 +3266,9 @@
       "latest_role": "Director",
       "latest_value_cad": 10000.0,
       "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.5816,
-      "price_range_20d": 40.38,
+      "volume_ratio_5d": 0.7115,
+      "price_range_20d": 38.0,
       "signal_reasons": []
-    },
-    {
-      "ticker": "GRAY.CN",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Graycliff Exploration Limited",
-      "insider_name": "Baker, Jason David",
-      "latest_role": "Director",
-      "latest_value_cad": 5000.099999999999,
-      "latest_trade_date": "2026-12-08",
-      "volume_ratio_5d": 0.9006,
-      "price_range_20d": 60.0,
-      "signal_reasons": [
-        "Insider buy $9,167 in 7d (Director)",
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
-    },
-    {
-      "ticker": "GSS.V",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Gossan Resources Limited",
-      "insider_name": "Mumin, Abdul-Hamid",
-      "latest_role": "Director",
-      "latest_value_cad": 7000.000000000001,
-      "latest_trade_date": "2026-11-27",
-      "volume_ratio_5d": 0.2968,
-      "price_range_20d": 100.0,
-      "signal_reasons": []
-    },
-    {
-      "ticker": "GRUN.CN",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Gold Runner Exploration Inc.",
-      "insider_name": "Wensley, Christopher James",
-      "latest_role": "Director",
-      "latest_value_cad": 360.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.707,
-      "price_range_20d": 34.25,
-      "signal_reasons": [
-        "Insider buy $4,110 in 7d (Director)"
-      ]
     },
     {
       "ticker": "GTC.V",
@@ -3226,27 +3282,46 @@
       "latest_role": "CEO",
       "latest_value_cad": 1000.0,
       "latest_trade_date": "2026-11-24",
-      "volume_ratio_5d": 0.674,
-      "price_range_20d": 45.24,
+      "volume_ratio_5d": 0.939,
+      "price_range_20d": 35.9,
       "signal_reasons": [
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "HPQ.V",
+      "ticker": "GRUN.CN",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "HPQ SILICON INC.",
-      "insider_name": "Smith, Peter Henderson",
+      "issuer": "Gold Runner Exploration Inc.",
+      "insider_name": "Wensley, Christopher James",
       "latest_role": "Director",
-      "latest_value_cad": 150000.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 1.2968,
-      "price_range_20d": 75.0,
+      "latest_value_cad": 555.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.7254,
+      "price_range_20d": 34.72,
       "signal_reasons": [
+        "Insider buy $4,665 in 7d (Director)"
+      ]
+    },
+    {
+      "ticker": "LGC.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Lavras Gold Corp.",
+      "insider_name": "Raykov, Rostislav Christov",
+      "latest_role": "Director",
+      "latest_value_cad": 9950.0,
+      "latest_trade_date": "2026-12-09",
+      "volume_ratio_5d": 0.6321,
+      "price_range_20d": 56.9,
+      "signal_reasons": [
+        "Insider buy $19,950 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -3262,8 +3337,8 @@
       "latest_role": "Director",
       "latest_value_cad": 2800.0,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.8422,
-      "price_range_20d": 50.0,
+      "volume_ratio_5d": 0.7765,
+      "price_range_20d": 37.5,
       "signal_reasons": [
         "Insider buy $2,800 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
@@ -3281,27 +3356,25 @@
       "latest_role": "Director",
       "latest_value_cad": 10000.0,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.4007,
-      "price_range_20d": 43.48,
+      "volume_ratio_5d": 0.387,
+      "price_range_20d": 47.62,
       "signal_reasons": []
     },
     {
-      "ticker": "SHOW.CN",
+      "ticker": "MLP.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Showcase Minerals Inc.",
-      "insider_name": "Bernard, Rene",
-      "latest_role": "Other",
-      "latest_value_cad": 360.0,
-      "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.4836,
-      "price_range_20d": 87.5,
-      "signal_reasons": [
-        "Post-drop setup (>20% decline from 30d high)"
-      ]
+      "issuer": "Millennial Potash Corp.",
+      "insider_name": "Jennings, Ross",
+      "latest_role": "10%Holder",
+      "latest_value_cad": 39609.0,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.4753,
+      "price_range_20d": 37.98,
+      "signal_reasons": []
     },
     {
       "ticker": "RUSH.V",
@@ -3315,46 +3388,29 @@
       "latest_role": "Director",
       "latest_value_cad": 641.9999999999999,
       "latest_trade_date": "2026-12-07",
-      "volume_ratio_5d": 1.0753,
+      "volume_ratio_5d": 0.9676,
       "price_range_20d": 40.0,
       "signal_reasons": [
         "Insider buy $1,342 in 7d (Director)",
+        "Upward momentum +25.0% in 5 days",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "PGR.CN",
+      "ticker": "OGO.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Planet Green Metals Inc.",
-      "insider_name": "Flynn, Charles",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 375.0,
-      "latest_trade_date": "2026-12-01",
-      "volume_ratio_5d": 0.0,
-      "price_range_20d": 66.67,
+      "issuer": "Organto Foods Inc.",
+      "insider_name": "Bromley, Steven Robert",
+      "latest_role": "Director",
+      "latest_value_cad": 8457.5,
+      "latest_trade_date": "2026-12-04",
+      "volume_ratio_5d": 0.7251,
+      "price_range_20d": 69.23,
       "signal_reasons": []
-    },
-    {
-      "ticker": "OPW.V",
-      "grade": "C",
-      "composite_score": 0.0,
-      "accumulation_flag": false,
-      "pre_breakout_flag": false,
-      "cluster_buying_flag": false,
-      "issuer": "Opawica Explorations Inc.",
-      "insider_name": "Morgan, Blake",
-      "latest_role": "Other",
-      "latest_value_cad": 1150.0,
-      "latest_trade_date": "2026-12-10",
-      "volume_ratio_5d": 0.3242,
-      "price_range_20d": 39.13,
-      "signal_reasons": [
-        "Insider buy $1,150 in 7d (Other)"
-      ]
     },
     {
       "ticker": "QCA.CN",
@@ -3371,8 +3427,25 @@
       "volume_ratio_5d": 0.3755,
       "price_range_20d": 37.5,
       "signal_reasons": [
-        "Insider buy $4,500 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
+      ]
+    },
+    {
+      "ticker": "OPW.V",
+      "grade": "C",
+      "composite_score": 0.0,
+      "accumulation_flag": false,
+      "pre_breakout_flag": false,
+      "cluster_buying_flag": false,
+      "issuer": "Opawica Explorations Inc.",
+      "insider_name": "Morgan, Blake",
+      "latest_role": "Other",
+      "latest_value_cad": 1150.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.2033,
+      "price_range_20d": 34.62,
+      "signal_reasons": [
+        "Insider buy $1,150 in 7d (Other)"
       ]
     },
     {
@@ -3387,10 +3460,9 @@
       "latest_role": "Director",
       "latest_value_cad": 4800.0,
       "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.5058,
-      "price_range_20d": 41.94,
+      "volume_ratio_5d": 0.5016,
+      "price_range_20d": 43.33,
       "signal_reasons": [
-        "Insider buy $4,800 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -3406,8 +3478,8 @@
       "latest_role": "Director",
       "latest_value_cad": 22799.999999999996,
       "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.6304,
-      "price_range_20d": 40.57,
+      "volume_ratio_5d": 0.8982,
+      "price_range_20d": 46.94,
       "signal_reasons": [
         "Insider buy $22,800 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
@@ -3425,10 +3497,10 @@
       "latest_role": "Director",
       "latest_value_cad": 1125.0,
       "latest_trade_date": "2026-12-11",
-      "volume_ratio_5d": 1.0474,
-      "price_range_20d": 35.71,
+      "volume_ratio_5d": 0.231,
+      "price_range_20d": 33.33,
       "signal_reasons": [
-        "Insider buy $1,925 in 7d (Director)",
+        "Insider buy $1,125 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
@@ -3444,25 +3516,28 @@
       "latest_role": "Director",
       "latest_value_cad": 5000.0,
       "latest_trade_date": "2026-11-24",
-      "volume_ratio_5d": 0.0148,
+      "volume_ratio_5d": 0.0871,
       "price_range_20d": 100.0,
       "signal_reasons": []
     },
     {
-      "ticker": "SUM.V",
+      "ticker": "VRB.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Summit Royalties Ltd.",
-      "insider_name": "Eddy, Stephen",
+      "issuer": "Vanadiumcorp Resource Inc.",
+      "insider_name": "Davenport, kristien",
       "latest_role": "Director",
-      "latest_value_cad": 112000.00000000001,
-      "latest_trade_date": "2026-12-02",
-      "volume_ratio_5d": 0.4995,
-      "price_range_20d": 33.33,
-      "signal_reasons": []
+      "latest_value_cad": 420.0,
+      "latest_trade_date": "2026-12-10",
+      "volume_ratio_5d": 0.7528,
+      "price_range_20d": 62.5,
+      "signal_reasons": [
+        "Insider buy $900 in 7d (Director)",
+        "Post-drop setup (>20% decline from 30d high)"
+      ]
     },
     {
       "ticker": "WCSB.V",
@@ -3476,27 +3551,25 @@
       "latest_role": "10%Holder",
       "latest_value_cad": 1750.0000000000002,
       "latest_trade_date": "2026-12-03",
-      "volume_ratio_5d": 0.0085,
+      "volume_ratio_5d": 0.0,
       "price_range_20d": 107.14,
       "signal_reasons": []
     },
     {
-      "ticker": "VRB.V",
+      "ticker": "VRY.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Vanadiumcorp Resource Inc.",
-      "insider_name": "Davenport, kristien",
+      "issuer": "Petro-Victory Energy Corp.",
+      "insider_name": "Gonzalez, Richard",
       "latest_role": "Director",
-      "latest_value_cad": 60.0,
-      "latest_trade_date": "2026-12-04",
-      "volume_ratio_5d": 0.3462,
-      "price_range_20d": 55.56,
-      "signal_reasons": [
-        "Insider buy $60 in 7d (Director)"
-      ]
+      "latest_value_cad": 5022.5,
+      "latest_trade_date": "2026-11-30",
+      "volume_ratio_5d": 0.9542,
+      "price_range_20d": 38.24,
+      "signal_reasons": []
     },
     {
       "ticker": "WISE.CN",
@@ -3510,28 +3583,28 @@
       "latest_role": "Director",
       "latest_value_cad": 11800.005000000001,
       "latest_trade_date": "2026-02-11",
-      "volume_ratio_5d": 0.7531,
+      "volume_ratio_5d": 0.5465,
       "price_range_20d": 200.0,
       "signal_reasons": [
         "Post-drop setup (>20% decline from 30d high)"
       ]
     },
     {
-      "ticker": "YMC.CN",
+      "ticker": "YFI.V",
       "grade": "C",
       "composite_score": 0.0,
       "accumulation_flag": false,
       "pre_breakout_flag": false,
       "cluster_buying_flag": false,
-      "issuer": "Yukon Metals Corp.",
-      "insider_name": "wolverton, mark frank",
-      "latest_role": "10%Holder",
-      "latest_value_cad": 1837.4999999999998,
-      "latest_trade_date": "2026-12-09",
-      "volume_ratio_5d": 0.804,
-      "price_range_20d": 71.87,
+      "issuer": "Edgewater Wireless Systems Inc.",
+      "insider_name": "Imrie, Brian Crompton",
+      "latest_role": "Director",
+      "latest_value_cad": 24000.0,
+      "latest_trade_date": "2026-12-11",
+      "volume_ratio_5d": 0.9574,
+      "price_range_20d": 33.33,
       "signal_reasons": [
-        "Insider buy $45,558 in 7d (10%Holder)",
+        "Insider buy $24,000 in 7d (Director)",
         "Post-drop setup (>20% decline from 30d high)"
       ]
     }
